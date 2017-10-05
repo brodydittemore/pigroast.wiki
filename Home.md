@@ -3,7 +3,7 @@ Resources/planning
   - Picking the hog 
     - Do not pick the dominate pig 
   - Stunning 
-    There are three common ways to stun a hog. The stun will typically last 15 seconds, which gives you time to stick and bleed out. An ideal scenario is where the hog is unaware of the intended outcome and is not agitated. The stun techniques are: 
+    Stunning the hog makes the killing process more humane, helping the hog to be less aware and decrease awareness of the slaughter process. There are three common ways to stun a hog. The stun will typically last 15 seconds, which gives you time to stick and bleed out. An ideal scenario is where the hog is unaware of the intended outcome and is not agitated. The stun techniques are: 
     - Head whack 
       Draw an imaginary line from ear to opposite key, target is the intersection, with a trajectory perpendicular to the surface. 
       - Hammer 
@@ -17,33 +17,44 @@ Resources/planning
     - Get it drunk 
       - Beer + cheap whiskey + sugar + corn ---> pour until they fall over drunk 
   - Bleeding Out 
+    Goal is to get the blood out as quickly as possible. Inserting a knife into a pig, with the intention of efficiently bleeding the pig out is called a "stick."
     Two techniques: 
-    - Carotid Artery 
+    - Carotid/Jugular Stick
+      - Imagine line from back of ear along jowl; entry point should be a bottom of chin, along this line.
+      - Insert knife, rack twice across spine with single entry by pivoting
+      - Avoid cutting the trachea
     - Heart Stick 
       - Enter on left of hog 
       - Between 4-6 rib, near armpit 
-        - Can feel a strong pulse/heartbit 
+        - Can feel a strong pulse/heartbeat 
         - Similar location on people 
       - Knife, or "sticker", doesn't need to be too long or wide 
       - Often the left foot is tied up, with foreleg bent, to give better access and protect sticker from hoove 
       - Stabbing too deeply can cause knife to pass into lungs or other organs 
         - Only a small pierce is needed 
       - Advantage: Blood is reserved within the chest cavity and does not need to be immediately collected. 
-  - Cleaning  
+  - Cleaning 
+    No one wants crap in their food.
+    - Hose wash 
+      - 
     - Suspended 
-      - Cut gambrel straps on forehooves 
-        - If a large hog, may be necessary to cut gambrel straps on hindhooves too 
-      - Pass gambrel through forehooves 
+      - Cut gambrel straps on fore hooves 
+        - Slits on left and right of hoove, allowing gambrel to pass behind tendons
+        - If a large hog, may be necessary to cut gambrel straps on hind hooves too 
+      - Pass gambrel through fore hooves 
       - Use block and tackle to suspend hog 
         - Depending on dehairing technique, ensure hog's low point clears the table or barrel 
       - Consider tying an additional line to hog or gambrel which can be used to move hog laterally 
         - Can be useful if dehairing with dunk technique, as this will keep the dunk water more clean and grant easier access by crew 
     - Tabletop 
   - Dehairing 
+    Dehairing is the least enjoyable part of the process. It will likely require a combination of the following methods. We normally scald with a dunk, then shave and burn where necessary.
     - Burn it off 
     - Shave it off 
     - Scalding 
       - Pour Over 
+        - Drape towel of hog, pour boiling water over, let sit for _____.
+        - Remove tower and scrap
       - Dunk 
         - Suspend the hog from a gantry and dunk into a metal 55 gallon barrel. 
           - Barrel set on concrete blocks with propane burner underneath 
@@ -55,7 +66,17 @@ Resources/planning
         - Target temperature is 147F 
           - Hotter will set the hair, making it more difficult to get out 
           - If too hot, add cold water 
-       - Keep the hog in the water for ~3 minutes at a time 
+         - Keep the hog in the water for ~3 minutes at a time 
+         - With a larger hog, suspend fore section first, dehair this, then suspend rear so that the final suspension can lead directly into evisceration. 
+         - Difficult areas can benefit from pour over
+        - Tools: 
+          - Bell scrapers work extremely well on thicker hair 
+          - Sharp knifes work for shaving off the finer hair 
+  - Toenail 
+  - Snout 
+  - Eyes 
+  - Ear 
+  - Evisceration 
   - General 
     - [How To Butcher a Pig Like Hand Hewn Farm](https://www.youtube.com/watch?v=pLj6-wkp5Mc&t) 
     - Australian Video 
