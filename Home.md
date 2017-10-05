@@ -36,8 +36,8 @@ Resources/planning
   - Cleaning 
     No one wants crap in their food.
     - Hose wash 
-      - 
-    - Suspended 
+      This is just a general cleaning. Hogs can be dirty and you want clean mean. Wash the blood, dirt, and farm santorum off with a hose. If you want, a patio scrubber can keep things cleaner down the line. After the initial hose wash, the hug can then be transferred to either a gambrel or tabletop for processing.
+    - Gambrel 
       - Cut gambrel straps on fore hooves 
         - Slits on left and right of hoove, allowing gambrel to pass behind tendons
         - If a large hog, may be necessary to cut gambrel straps on hind hooves too 
@@ -49,8 +49,6 @@ Resources/planning
     - Tabletop 
   - Dehairing 
     Dehairing is the least enjoyable part of the process. It will likely require a combination of the following methods. We normally scald with a dunk, then shave and burn where necessary.
-    - Burn it off 
-    - Shave it off 
     - Scalding 
       - Pour Over 
         - Drape towel of hog, pour boiling water over, let sit for _____.
@@ -72,7 +70,18 @@ Resources/planning
         - Tools: 
           - Bell scrapers work extremely well on thicker hair 
           - Sharp knifes work for shaving off the finer hair 
-  - Toenail 
+    - Burn it off 
+      - Use a propane torch to burn off the stubborn areas.
+      - Burned hair stinks - minimize hair burning because this leaves stubble and isn't enjoyable.
+    - Shave it off 
+      - This technique also leaves some stubble and works best for the areas of finer hair.
+    - Final check 
+      - Hawaiians have a sweet technique with salt that cleans the pig up, removing any burnt hair, ash, etc. 
+        - We haven't successfully replicated this. 
+      - Scrapers also work 
+      - Stiff scrub brushes work 
+      - Do not use steel wool 
+  - Toenails 
   - Snout 
   - Eyes 
   - Ear 
