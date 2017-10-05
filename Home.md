@@ -1,0 +1,136 @@
+Resources/planning 
+- Slaughter & Butchering 
+  - Picking the hog 
+    - Do not pick the dominate pig 
+  - Stunning 
+    There are three common ways to stun a hog. The stun will typically last 15 seconds, which gives you time to stick and bleed out. An ideal scenario is where the hog is unaware of the intended outcome and is not agitated. The stun techniques are: 
+    - Head whack 
+      Draw an imaginary line from ear to opposite key, target is the intersection, with a trajectory perpendicular to the surface. 
+      - Hammer 
+      - Firearm 
+        - .410 
+        - .22 LR 
+      - Captive Bolt 
+        - May cost $350+ 
+    - Electric Shock 
+      - Strong current passes across the frontal lobe 
+    - Get it drunk 
+      - Beer + cheap whiskey + sugar + corn ---> pour until they fall over drunk 
+  - Bleeding Out 
+    Two techniques: 
+    - Carotid Artery 
+    - Heart Stick 
+      - Enter on left of hog 
+      - Between 4-6 rib, near armpit 
+        - Can feel a strong pulse/heartbit 
+        - Similar location on people 
+      - Knife, or "sticker", doesn't need to be too long or wide 
+      - Often the left foot is tied up, with foreleg bent, to give better access and protect sticker from hoove 
+      - Stabbing too deeply can cause knife to pass into lungs or other organs 
+        - Only a small pierce is needed 
+      - Advantage: Blood is reserved within the chest cavity and does not need to be immediately collected. 
+  - Cleaning  
+    - Suspended 
+      - Cut gambrel straps on forehooves 
+        - If a large hog, may be necessary to cut gambrel straps on hindhooves too 
+      - Pass gambrel through forehooves 
+      - Use block and tackle to suspend hog 
+        - Depending on dehairing technique, ensure hog's low point clears the table or barrel 
+      - Consider tying an additional line to hog or gambrel which can be used to move hog laterally 
+        - Can be useful if dehairing with dunk technique, as this will keep the dunk water more clean and grant easier access by crew 
+    - Tabletop 
+  - Dehairing 
+    - Burn it off 
+    - Shave it off 
+    - Scalding 
+      - Pour Over 
+      - Dunk 
+        - Suspend the hog from a gantry and dunk into a metal 55 gallon barrel. 
+          - Barrel set on concrete blocks with propane burner underneath 
+          - Barrel should only be filled 60% with water 
+            - More full will cause overflow with dunking hug 
+          - A 60% full barrel of water can reach temperature in __ minutes using a ____. 
+        - Lime helps to make hair "slip" 
+          - Can use wood ash 
+        - Target temperature is 147F 
+          - Hotter will set the hair, making it more difficult to get out 
+          - If too hot, add cold water 
+       - Keep the hog in the water for ~3 minutes at a time 
+  - General 
+    - [How To Butcher a Pig Like Hand Hewn Farm](https://www.youtube.com/watch?v=pLj6-wkp5Mc&t) 
+    - Australian Video 
+  - Cuts 
+    - [Breaking a hog down](https://vimeo.com/32367993) 
+- General 
+  - [Sugar Mountain Farm](http://http://sugarmtnfarm.com/) 
+  - [Farmstead Meatsmith](https://farmsteadmeatsmith.com/) 
+- Breeds & Assessment 
+- Recipes 
+  - Brine  
+  - Injections 
+  - Rubs 
+  - Sauces 
+- Drinks 
+- Backup bands 
+- Yard layout 
+  - Electrical 
+  - Lighting 
+    - Torches 
+    - Pig Prep 
+    - Tree lights 
+  - Tables 
+  - Firepits 
+  - Chairs 
+  - Beverages 
+  - Trashcans 
+  - Recycling 
+  - Picnic blankets 
+- How to butcher 
+- Gantry 
+- Water temp/scalding process 
+- Scraping 
+- Cooking process 
+  - Spit 
+    - Device 
+    - Windblock 
+    - Charcoal holders 
+    - Temperature 
+    - Time 
+    - Turning 
+  - Smoke 
+    - Pit 
+      - Airflow 
+    - Stretcher 
+    - Cover 
+    - Fuel 
+      - Wood 
+      - Propane 
+    - Rocks 
+    - Temperature 
+    - Time 
+    - Flipping 
+  - Roast 
+    - Pit 
+      - Airflow 
+    - Stretcher 
+    - Cover 
+    - Fuel 
+      - Wood 
+      - Propane 
+    - Rocks 
+    - Temperature 
+    - Time 
+    - Flipping 
+  - Imu 
+    - Hole 
+    - Wood 
+    - Rocks 
+    - Wrap 
+    - Vegetation 
+    - Time 
+- Brining 
+  - Tub 
+  - Basic 
+  - Additives 
+  - Temperature 
+  - Draining 
