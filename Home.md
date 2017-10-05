@@ -2,10 +2,20 @@
 ### Slaughter & Butchering 
 #### Hog Selection
 ##### Breed 
+###### Lard vs Bacon 
+###### Dehairing
 ##### Size 
-##### Judging
+###### Estimating size with a strong
+- Hanging Weight (pounds) = (Length * (2 * Girth )) / 400 
+- http://sugarmtnfarm.com/2006/01/13/how-to-weigh-a-pig-with-a-string/
+###### Estimating size with a stick 
+- Market weight (250lb) hogs have an average length of 48"
+- http://sugarmtnfarm.com/2014/01/26/measuring-pigs-with-a-stick/
+###### Converting from Live Weight on Down
 ##### Other Factors
 - Do not pick the dominate pig 
+- Parasites 
+- Sickness 
 #### Stunning 
 Stunning the hog makes the killing process more humane, helping the hog to be less aware and decrease awareness of the slaughter process. There are three common ways to stun a hog. The stun will typically last 15 seconds, which gives you time to stick and bleed out. An ideal scenario is where the hog is unaware of the intended outcome and is not agitated. 
 The stun techniques are: 
