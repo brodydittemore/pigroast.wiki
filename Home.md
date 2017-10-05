@@ -1,53 +1,59 @@
-Resources/planning 
-- Slaughter & Butchering 
-  - Picking the hog 
-    - Do not pick the dominate pig 
-  - Stunning 
-    Stunning the hog makes the killing process more humane, helping the hog to be less aware and decrease awareness of the slaughter process. There are three common ways to stun a hog. The stun will typically last 15 seconds, which gives you time to stick and bleed out. An ideal scenario is where the hog is unaware of the intended outcome and is not agitated. The stun techniques are: 
-    - Head whack 
-      Draw an imaginary line from ear to opposite key, target is the intersection, with a trajectory perpendicular to the surface. 
-      - Hammer 
-      - Firearm 
-        - .410 
-        - .22 LR 
-      - Captive Bolt 
-        - May cost $350+ 
-    - Electric Shock 
-      - Strong current passes across the frontal lobe 
-    - Get it drunk 
-      - Beer + cheap whiskey + sugar + corn ---> pour until they fall over drunk 
-  - Bleeding Out 
-    Goal is to get the blood out as quickly as possible. Inserting a knife into a pig, with the intention of efficiently bleeding the pig out is called a "stick."
-    Two techniques: 
-    - Carotid/Jugular Stick
-      - Imagine line from back of ear along jowl; entry point should be a bottom of chin, along this line.
-      - Insert knife, rack twice across spine with single entry by pivoting
-      - Avoid cutting the trachea
-    - Heart Stick 
-      - Enter on left of hog 
-      - Between 4-6 rib, near armpit 
-        - Can feel a strong pulse/heartbeat 
-        - Similar location on people 
-      - Knife, or "sticker", doesn't need to be too long or wide 
-      - Often the left foot is tied up, with foreleg bent, to give better access and protect sticker from hoove 
-      - Stabbing too deeply can cause knife to pass into lungs or other organs 
-        - Only a small pierce is needed 
-      - Advantage: Blood is reserved within the chest cavity and does not need to be immediately collected. 
-  - Cleaning 
-    No one wants crap in their food.
-    - Hose wash 
-      This is just a general cleaning. Hogs can be dirty and you want clean mean. Wash the blood, dirt, and farm santorum off with a hose. If you want, a patio scrubber can keep things cleaner down the line. After the initial hose wash, the hug can then be transferred to either a gambrel or tabletop for processing.
-    - Gambrel 
-      - Cut gambrel straps on fore hooves 
-        - Slits on left and right of hoove, allowing gambrel to pass behind tendons
-        - If a large hog, may be necessary to cut gambrel straps on hind hooves too 
-      - Pass gambrel through fore hooves 
-      - Use block and tackle to suspend hog 
-        - Depending on dehairing technique, ensure hog's low point clears the table or barrel 
-      - Consider tying an additional line to hog or gambrel which can be used to move hog laterally 
-        - Can be useful if dehairing with dunk technique, as this will keep the dunk water more clean and grant easier access by crew 
-    - Tabletop 
-  - Dehairing 
+## Resources/planning 
+### Slaughter & Butchering 
+#### Hog Selection
+##### Breed 
+##### Size 
+##### Judging
+##### Other Factors
+- Do not pick the dominate pig 
+#### Stunning 
+Stunning the hog makes the killing process more humane, helping the hog to be less aware and decrease awareness of the slaughter process. There are three common ways to stun a hog. The stun will typically last 15 seconds, which gives you time to stick and bleed out. An ideal scenario is where the hog is unaware of the intended outcome and is not agitated. 
+The stun techniques are: 
+##### Head whack 
+Draw an imaginary line from ear to opposite key, target is the intersection, with a trajectory perpendicular to the surface. 
+Methods: 
+- Hammer 
+- Firearm 
+  - .410 
+  - .22 LR 
+- Captive Bolt 
+  - May cost $350+ 
+##### Electric Shock 
+Strong current passes across the frontal lobe 
+##### Get it drunk 
+  - Beer + cheap whiskey + sugar + corn ---> pour until they fall over drunk 
+#### Bleeding Out 
+Goal is to get the blood out as quickly as possible. Inserting a knife into a pig, with the intention of efficiently bleeding the pig out is called a "stick."
+Two techniques: 
+##### Carotid/Jugular Stick
+- Imagine line from back of ear along jowl; entry point should be a bottom of chin, along this line.
+- Insert knife, rack twice across spine with single entry by pivoting
+- Avoid cutting the trachea
+##### Heart Stick 
+- Enter on left of hog 
+- Between 4-6 rib, near armpit 
+  - Can feel a strong pulse/heartbeat 
+  - Similar location on people 
+- Knife, or "sticker", doesn't need to be too long or wide 
+- Often the left foot is tied up, with foreleg bent, to give better access and protect sticker from hoove 
+- Stabbing too deeply can cause knife to pass into lungs or other organs 
+  - Only a small pierce is needed 
+- Advantage: Blood is reserved within the chest cavity and does not need to be immediately collected. 
+#### Cleaning 
+No one wants crap in their food.
+##### Hose wash 
+This is just a general cleaning. Hogs can be dirty and you want clean mean. Wash the blood, dirt, and farm santorum off with a hose. If you want, a patio scrubber can keep things cleaner down the line. After the initial hose wash, the hug can then be transferred to either a gambrel or tabletop for processing.
+##### Gambrel Method
+- Cut gambrel straps on fore hooves 
+  - Slits on left and right of hoove, allowing gambrel to pass behind tendons
+  - If a large hog, may be necessary to cut gambrel straps on hind hooves too 
+  - Pass gambrel through fore hooves 
+- Use block and tackle to suspend hog 
+  - Depending on dehairing technique, ensure hog's low point clears the table or barrel 
+- Consider tying an additional line to hog or gambrel which can be used to move hog laterally 
+  - Can be useful if dehairing with dunk technique, as this will keep the dunk water more clean and grant easier access by crew 
+##### Tabletop Method
+#### Dehairing 
     Dehairing is the least enjoyable part of the process. It will likely require a combination of the following methods. We normally scald with a dunk, then shave and burn where necessary.
     - Scalding 
       - Pour Over 
