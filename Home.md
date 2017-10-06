@@ -103,14 +103,13 @@ Dehairing is the least enjoyable part of the process. It will likely require a c
 #### Evisceration 
 
 ## General Hog Processing
-    - [How To Butcher a Pig Like Hand Hewn Farm](https://www.youtube.com/watch?v=pLj6-wkp5Mc&t) 
-    - [8 minutes to process a ~100 pound pig](https://www.youtube.com/watch?v=vB9Zsqo9K3w)
+[How To Butcher a Pig Like Hand Hewn Farm](https://www.youtube.com/watch?v=pLj6-wkp5Mc&t) 
+[8 minutes to process a ~100 pound pig](https://www.youtube.com/watch?v=vB9Zsqo9K3w)
 ## Cuts 
-    - [Breaking a hog down](https://vimeo.com/32367993) 
+[Breaking a hog down](https://vimeo.com/32367993) 
 ## General 
-  - [Sugar Mountain Farm](http://http://sugarmtnfarm.com/) 
-  - [Farmstead Meatsmith](https://farmsteadmeatsmith.com/) 
-## Breeds & Assessment 
+[Sugar Mountain Farm](http://http://sugarmtnfarm.com/) 
+[Farmstead Meatsmith](https://farmsteadmeatsmith.com/) 
 ## Recipes 
 ### Brine  
 ### Injections 
