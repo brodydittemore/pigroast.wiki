@@ -64,44 +64,44 @@ This is just a general cleaning. Hogs can be dirty and you want clean mean. Wash
   - Can be useful if dehairing with dunk technique, as this will keep the dunk water more clean and grant easier access by crew 
 ##### Tabletop Method
 #### Dehairing 
-    Dehairing is the least enjoyable part of the process. It will likely require a combination of the following methods. We normally scald with a dunk, then shave and burn where necessary.
-    - Scalding 
-      - Pour Over 
-        - Drape towel of hog, pour boiling water over, let sit for _____.
-        - Remove tower and scrap
-      - Dunk 
-        - Suspend the hog from a gantry and dunk into a metal 55 gallon barrel. 
-          - Barrel set on concrete blocks with propane burner underneath 
-          - Barrel should only be filled 60% with water 
-            - More full will cause overflow with dunking hug 
-          - A 60% full barrel of water can reach temperature in __ minutes using a ____. 
-        - Lime helps to make hair "slip" 
-          - Can use wood ash 
-        - Target temperature is 147F 
-          - Hotter will set the hair, making it more difficult to get out 
-          - If too hot, add cold water 
-         - Keep the hog in the water for ~3 minutes at a time 
-         - With a larger hog, suspend fore section first, dehair this, then suspend rear so that the final suspension can lead directly into evisceration. 
-         - Difficult areas can benefit from pour over
-        - Tools: 
-          - Bell scrapers work extremely well on thicker hair 
-          - Sharp knifes work for shaving off the finer hair 
-    - Burn it off 
-      - Use a propane torch to burn off the stubborn areas.
-      - Burned hair stinks - minimize hair burning because this leaves stubble and isn't enjoyable.
-    - Shave it off 
-      - This technique also leaves some stubble and works best for the areas of finer hair.
-    - Final check 
-      - Hawaiians have a sweet technique with salt that cleans the pig up, removing any burnt hair, ash, etc. 
-        - We haven't successfully replicated this. 
-      - Scrapers also work 
-      - Stiff scrub brushes work 
-      - Do not use steel wool 
-  - Toenails 
-  - Snout 
-  - Eyes 
-  - Ear 
-  - Evisceration 
+Dehairing is the least enjoyable part of the process. It will likely require a combination of the following methods. We normally scald with a dunk, then shave and burn where necessary.
+##### Scalding 
+###### Pour Over 
+- Drape towel of hog, pour boiling water over, let sit for _____.
+- Remove tower and scrap
+###### Dunk 
+- Suspend the hog from a gantry and dunk into a metal 55 gallon barrel. 
+  - Barrel set on concrete blocks with propane burner underneath 
+  - Barrel should only be filled 60% with water 
+    - More full will cause overflow with dunking hug 
+  - A 60% full barrel of water can reach temperature in __ minutes using a ____. 
+  - Lime helps to make hair "slip" 
+    - Can use wood ash 
+  - Target temperature is 147F 
+    - Hotter will set the hair, making it more difficult to get out 
+    - If too hot, add cold water 
+  - Keep the hog in the water for ~3 minutes at a time 
+  - With a larger hog, suspend fore section first, dehair this, then suspend rear so that the final suspension can lead directly into evisceration. 
+- Tools: 
+  - Bell scrapers work extremely well on thicker hair 
+  - Sharp knifes work for shaving off the finer hair 
+##### Burn it off 
+- Use a propane torch to burn off the stubborn areas.
+- Burned hair stinks - minimize hair burning because this leaves stubble and isn't enjoyable. 
+##### Shave it off 
+- This technique also leaves some stubble and works best for the areas of finer hair.
+##### Final check 
+- Hawaiians have a sweet technique with salt that cleans the pig up, removing any burnt hair, ash, etc. 
+  - We haven't successfully replicated this. 
+- Scrapers also work 
+- Stiff scrub brushes work 
+- Do not use steel wool 
+#### Toenails 
+#### Snout 
+#### Eyes 
+#### Ears 
+#### Evisceration 
+
   - General 
     - [How To Butcher a Pig Like Hand Hewn Farm](https://www.youtube.com/watch?v=pLj6-wkp5Mc&t) 
     - Australian Video 
