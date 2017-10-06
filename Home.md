@@ -20,18 +20,17 @@
 Stunning the hog makes the killing process more humane, helping the hog to be less aware and decrease awareness of the slaughter process. There are three common ways to stun a hog. The stun will typically last 15 seconds, which gives you time to stick and bleed out. An ideal scenario is where the hog is unaware of the intended outcome and is not agitated. 
 The stun techniques are: 
 ##### Head whack 
-Draw an imaginary line from ear to opposite key, target is the intersection, with a trajectory perpendicular to the surface. 
-Methods: 
-- Hammer 
-- Firearm 
-  - .410 
-  - .22 LR 
-- Captive Bolt 
-  - May cost $350+ 
+Draw an imaginary line from ear to opposite key, target is the intersection, with a trajectory perpendicular to the surface. A hard blow to the head accomplishes this, but the most common ways are:
+######  Hammer 
+######  Firearm 
+- .410 
+- .22 LR 
+######  Captive Bolt 
+- May cost $350+ 
 ##### Electric Shock 
 Strong current passes across the frontal lobe 
 ##### Get it drunk 
-  - Beer + cheap whiskey + sugar + corn ---> pour until they fall over drunk 
+- Beer + cheap whiskey + sugar + corn ---> pour until they fall over drunk 
 #### Bleeding Out 
 Goal is to get the blood out as quickly as possible. Inserting a knife into a pig, with the intention of efficiently bleeding the pig out is called a "stick."
 Two techniques: 
@@ -45,7 +44,7 @@ Two techniques:
   - Can feel a strong pulse/heartbeat 
   - Similar location on people 
 - Knife, or "sticker", doesn't need to be too long or wide 
-- Often the left foot is tied up, with foreleg bent, to give better access and protect sticker from hoove 
+- Often the left foot is curled up and pulled back with foreleg bent, to give better access and protect sticker from hoof the location for the stick 
 - Stabbing too deeply can cause knife to pass into lungs or other organs 
   - Only a small pierce is needed 
 - Advantage: Blood is reserved within the chest cavity and does not need to be immediately collected. 
@@ -54,9 +53,9 @@ No one wants crap in their food.
 ##### Hose wash 
 This is just a general cleaning. Hogs can be dirty and you want clean mean. Wash the blood, dirt, and farm santorum off with a hose. If you want, a patio scrubber can keep things cleaner down the line. After the initial hose wash, the hug can then be transferred to either a gambrel or tabletop for processing.
 ##### Gambrel Method
-- Cut gambrel straps on fore hooves 
+- Cut gambrel straps on hind hooves 
   - Slits on left and right of hoove, allowing gambrel to pass behind tendons
-  - If a large hog, may be necessary to cut gambrel straps on hind hooves too 
+  - If a large hog, may be necessary to cut gambrel straps on fore hooves too 
   - Pass gambrel through fore hooves 
 - Use block and tackle to suspend hog 
   - Depending on dehairing technique, ensure hog's low point clears the table or barrel 
@@ -74,9 +73,10 @@ Dehairing is the least enjoyable part of the process. It will likely require a c
   - Barrel set on concrete blocks with propane burner underneath 
   - Barrel should only be filled 60% with water 
     - More full will cause overflow with dunking hug 
-  - A 60% full barrel of water can reach temperature in __ minutes using a ____. 
-  - Lime helps to make hair "slip" 
-    - Can use wood ash 
+  - A 60% full barrel of water can reach temperature in __ minutes using a banjo burner. 
+  - Lime helps to make hair "slip"
+    - Use 1/4 cup 
+    - Hardwood ash can substitute 
   - Target temperature is 147F 
     - Hotter will set the hair, making it more difficult to get out 
     - If too hot, add cold water 
@@ -102,81 +102,79 @@ Dehairing is the least enjoyable part of the process. It will likely require a c
 #### Ears 
 #### Evisceration 
 
-  - General 
+## General Hog Processing
     - [How To Butcher a Pig Like Hand Hewn Farm](https://www.youtube.com/watch?v=pLj6-wkp5Mc&t) 
-    - Australian Video 
-  - Cuts 
+    - [8 minutes to process a ~100 pound pig](https://www.youtube.com/watch?v=vB9Zsqo9K3w)
+## Cuts 
     - [Breaking a hog down](https://vimeo.com/32367993) 
-- General 
+## General 
   - [Sugar Mountain Farm](http://http://sugarmtnfarm.com/) 
   - [Farmstead Meatsmith](https://farmsteadmeatsmith.com/) 
-- Breeds & Assessment 
-- Recipes 
-  - Brine  
-  - Injections 
-  - Rubs 
-  - Sauces 
-- Drinks 
-- Backup bands 
-- Yard layout 
-  - Electrical 
-  - Lighting 
-    - Torches 
-    - Pig Prep 
-    - Tree lights 
-  - Tables 
-  - Firepits 
-  - Chairs 
-  - Beverages 
-  - Trashcans 
-  - Recycling 
-  - Picnic blankets 
-- How to butcher 
-- Gantry 
-- Water temp/scalding process 
-- Scraping 
-- Cooking process 
-  - Spit 
-    - Device 
-    - Windblock 
-    - Charcoal holders 
-    - Temperature 
-    - Time 
-    - Turning 
-  - Smoke 
-    - Pit 
-      - Airflow 
-    - Stretcher 
-    - Cover 
-    - Fuel 
-      - Wood 
-      - Propane 
-    - Rocks 
-    - Temperature 
-    - Time 
-    - Flipping 
-  - Roast 
-    - Pit 
-      - Airflow 
-    - Stretcher 
-    - Cover 
-    - Fuel 
-      - Wood 
-      - Propane 
-    - Rocks 
-    - Temperature 
-    - Time 
-    - Flipping 
-  - Imu 
-    - Hole 
-    - Wood 
-    - Rocks 
-    - Wrap 
-    - Vegetation 
-    - Time 
-- Brining 
-  - Tub 
-  - Basic 
-  - Additives 
-  - Temperature 
-  - Draining 
+## Breeds & Assessment 
+## Recipes 
+### Brine  
+### Injections 
+### Rubs 
+### Sauces 
+## Drinks 
+## Yard layout 
+## Electrical 
+## Lighting 
+### Torches 
+### Pig Prep 
+### Tree lights 
+### Tables 
+### Firepits 
+### Seating 
+### Beverages 
+### Trashcans 
+### Recycling 
+### Picnic blankets 
+
+## Building the Gantry 
+## Cooking process 
+### Spit 
+#### Device 
+#### Windblock 
+#### Charcoal holders 
+#### Temperature 
+#### Time 
+#### Turning 
+### Smoke 
+#### Pit 
+##### Airflow 
+#### Stretcher 
+#### Cover 
+#### Fuel 
+##### Wood 
+##### Propane 
+#### Rocks 
+#### Temperature 
+#### Time 
+#### Flipping 
+### Roast 
+#### Pit 
+##### Airflow 
+#### Stretcher 
+#### Cover 
+#### Fuel 
+##### Wood 
+##### Propane 
+#### Rocks 
+#### Temperature 
+#### Time 
+#### Flipping 
+### Imu 
+#### Hole 
+#### Wood 
+#### Rocks 
+#### Wrap 
+#### Cage
+#### Vegetation 
+#### Time 
+## Brining 
+### Tub 
+### Basic 
+### Additives 
+### Temperature 
+### Draining 
