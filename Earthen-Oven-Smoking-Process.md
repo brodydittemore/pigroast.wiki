@@ -1,4 +1,4 @@
-## Pit Smoking 
+## Earthen Oven (Smoking) Process 
 ### Pit 
 #### Airflow 
 ### Stretcher 
