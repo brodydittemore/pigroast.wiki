@@ -75,7 +75,7 @@ Market weight (250lb) hogs have an average length of 48"
     - Skin lesions 
     - Blueing of the extremities 
     - Abnormal respiration (very deep or very shallow) 
-- **Gender**: Male pigs, especially durocs, are more likely to develop [board taint](https://en.wikipedia.org/wiki/Boar_taint), which makes meat smell sort of like piss.
+- **Gender**: Male pigs, especially durocs, are more likely to develop [boar taint](https://en.wikipedia.org/wiki/Boar_taint), which makes meat smell sort of like piss.
 
 # Slaughter 
 
