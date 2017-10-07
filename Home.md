@@ -238,10 +238,22 @@ Start by taking the head off.
 4. Remove the liver and reserve it 
 5. Remove the heart and reserve it 
 6. Remove the lungs and reserve them 
+7. Remove the stomach and reserve it 
+
 ### Intestines 
 1. Locate the small intestines and begin separating it from the connective tissue. 
 2. Once a 6 foot section has been separated, cut it out.
 3. Rinse the inside using plugs of water from a hose 
+  - Can also pass a large clove of garlic through, to force out stuff 
+4. [Turn Intestine inside out](https://www.youtube.com/watch?v=YdL_av0-ESw) 
+5. Scrape off the internal membrane 
+  - The back of a butter knife will work 
+  - Could try pulling intestine back and forth over an edge 
+
+### Stomach 
+1. Turn inside out 
+2. Rub with salt and scrap to remove the membrane 
+3. Rinse 
 
 ## Process the Head 
 1. Using a sharp knife, shave off as much hair as possible 
