@@ -1,3 +1,15 @@
+# General Hog Processing
+- [How To Butcher a Pig Like Hand Hewn Farm](https://www.youtube.com/watch?v=pLj6-wkp5Mc&t) 
+- [8 minutes to process a ~100 pound pig](https://www.youtube.com/watch?v=vB9Zsqo9K3w) 
+- [FAO Guidelines for Livestock Stunning Methods](http://www.fao.org/docrep/003/x6909e/x6909e09.htm#b3-Stunning%20methods) 
+
+# Cuts 
+[Breaking a hog down](https://vimeo.com/32367993) 
+
+# General 
+- [Sugar Mountain Farm](http://http://sugarmtnfarm.com/) 
+- [Farmstead Meatsmith](https://farmsteadmeatsmith.com/) 
+
 # Hog Selection
 
 ## Breed 
@@ -323,66 +335,6 @@ Start by taking the head off.
 # Inspection 
 During slaughter and processing, the hog should be inspected for abnormalities. Bruises, minor injuries, parasites in the organs, enclosed abscesses, and single tumors are frequently local conditions that can be easily removed. However, congestion or inflammation of the lungs, intestines, kidneys, inner surface of chest, or abdominal cavity and numerous yellowish or pearl-like growths scattered throughout the organs should be viewed seriously. Carcasses and viscera having such abnormalities should be examined by an expert and his opinion obtained as to the wholesomeness of the meat.
 
-# General Hog Processing
-- [How To Butcher a Pig Like Hand Hewn Farm](https://www.youtube.com/watch?v=pLj6-wkp5Mc&t) 
-- [8 minutes to process a ~100 pound pig](https://www.youtube.com/watch?v=vB9Zsqo9K3w) 
-- [FAO Guidelines for Livestock Stunning Methods](http://www.fao.org/docrep/003/x6909e/x6909e09.htm#b3-Stunning%20methods) 
-
-# Cuts 
-[Breaking a hog down](https://vimeo.com/32367993) 
-
-# General 
-- [Sugar Mountain Farm](http://http://sugarmtnfarm.com/) 
-- [Farmstead Meatsmith](https://farmsteadmeatsmith.com/) 
-
-# Recipes 
-## Brine  
-[See Brining below](https://github.com/brodydittemore/pigroast/wiki#brining)
-
-## Injections 
-Forcing brine or flavoring into the meat speeds up the brining process and/or acceptance of flavor. It works well. Don't use a basic syringe, save that for junkies and diabetics. Likewise don't use [one of these](https://www.amazon.com/Cuisinart-CMM-232-Flavor-Injector/dp/B00N0L5NQW/ref=sr_1_sc_1?s=lawn-garden&ie=UTF8&qid=1507399658&sr=1-1-spell&keywords=cuisinart+flabor+injector) which are intended for muscle. Use one of [these badboys](https://www.amazon.com/gp/product/B000KDZ1VA/ref=oh_aui_search_detailpage?ie=UTF8&psc=1) which can pierce thick pork skin and stand up to real use. Otherwise your needle will bend and make the whole thing worthless. 
-
-### Brine 
-You inject the carcass with whatever brine you are using. You may need to filter the brine if you have chunks of stuff that won't fit through the needle. 
-
-### Pork Jelly 
-Pork bones + Onions + Apply Juice + Dry Rub. This pork jelly has been one of the best things we've come up with. The flavor profile is basic and general, making it useful and adaptable for whatever end goal you have. For a market weight pig, the following recipe should give you plenty of stuff to inject. Concocting this will cost you about $20 - it is well spent, especially if you do not brine. If you are brining, you can do this too. 
-- Ingredients: 
-  - Pork Bones: 50oz
-  - Onions (sliced): 20oz
-  - Apple Juice: 100oz
-  - Dry Rub: 1/2 cup
-
-- Method: 
-  1. Brown the bones and onions in the oven 
-  2. Bring apple juice to a simmer in a large pot 
-  3. Transfer bones and onion to pot 
-  4. Simmer that for a long time, until the collagen from the bones starts to thicken everything up. 
-  5. Finish by adding 1/2 cup of dry rub 
-
-## Rubs 
-
-## Sauces 
-
-# Drinks 
-
-# Yard layout 
-
-# Electrical 
-
-# Lighting 
-## Torches 
-## Pig Prep 
-## Tree lights 
-## Tables 
-## Firepits 
-## Seating 
-## Beverages 
-## Trashcans 
-## Recycling 
-## Picnic blankets 
-## Building the Gantry 
-
 # Cooking process 
 
 ## Spit 
@@ -576,3 +528,52 @@ Minimum 24 hours
 
 ## Draining 
 You could do this by hand, dipping a pot into the brine and then carrying to a sink. Or if the tub is outside, you can use poke a hole. The easiest is in a bathtub where you can just open the drain (seive our any large chunks first). We usually use a garden hose and create a siphon. Since we brine in our basement, the soon empties directly into a sump pump and magically disappears. Monitor both ends of the siphon and keep it in place, and unclogged - restarting a porky, briny siphon may taste like bacon, but it isn't very enjoyable. It can be worse. Keep a bottle of bourbon nearby. 
+
+# Recipes 
+## Brine  
+[See Brining](https://github.com/brodydittemore/pigroast/wiki#brining)
+
+## Injections 
+Forcing brine or flavoring into the meat speeds up the brining process and/or acceptance of flavor. It works well. Don't use a basic syringe, save that for junkies and diabetics. Likewise don't use [one of these](https://www.amazon.com/Cuisinart-CMM-232-Flavor-Injector/dp/B00N0L5NQW/ref=sr_1_sc_1?s=lawn-garden&ie=UTF8&qid=1507399658&sr=1-1-spell&keywords=cuisinart+flabor+injector) which are intended for muscle. Use one of [these badboys](https://www.amazon.com/gp/product/B000KDZ1VA/ref=oh_aui_search_detailpage?ie=UTF8&psc=1) which can pierce thick pork skin and stand up to real use. Otherwise your needle will bend and make the whole thing worthless. 
+
+### Brine 
+You inject the carcass with whatever brine you are using. You may need to filter the brine if you have chunks of stuff that won't fit through the needle. 
+
+### Pork Jelly 
+Pork bones + Onions + Apply Juice + Dry Rub. This pork jelly has been one of the best things we've come up with. The flavor profile is basic and general, making it useful and adaptable for whatever end goal you have. For a market weight pig, the following recipe should give you plenty of stuff to inject. Concocting this will cost you about $20 - it is well spent, especially if you do not brine. If you are brining, you can do this too. 
+- Ingredients: 
+  - Pork Bones: 50oz
+  - Onions (sliced): 20oz
+  - Apple Juice: 100oz
+  - Dry Rub: 1/2 cup
+
+- Method: 
+  1. Brown the bones and onions in the oven 
+  2. Bring apple juice to a simmer in a large pot 
+  3. Transfer bones and onion to pot 
+  4. Simmer that for a long time, until the collagen from the bones starts to thicken everything up. 
+  5. Finish by adding 1/2 cup of dry rub 
+
+## Rubs 
+
+## Sauces 
+
+
+# Drinks 
+
+# Yard layout 
+
+# Electrical 
+
+# Lighting 
+## Torches 
+## Pig Prep 
+## Tree lights 
+## Tables 
+## Firepits 
+## Seating 
+## Beverages 
+## Trashcans 
+## Recycling 
+## Picnic blankets 
+## Building the Gantry 
