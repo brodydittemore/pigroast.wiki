@@ -1,6 +1,3 @@
-# Inspection 
-During slaughter and processing, the hog should be inspected for abnormalities. Bruises, minor injuries, parasites in the organs, enclosed abscesses, and single tumors are frequently local conditions that can be easily removed. However, congestion or inflammation of the lungs, intestines, kidneys, inner surface of chest, or abdominal cavity and numerous yellowish or pearl-like growths scattered throughout the organs should be viewed seriously. Carcasses and viscera having such abnormalities should be examined by an expert and his opinion obtained as to the wholesomeness of the meat.
-
 # Cooking process 
 
 ## Spit 
