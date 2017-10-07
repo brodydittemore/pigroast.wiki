@@ -387,14 +387,99 @@ During slaughter and processing, the hog should be inspected for abnormalities. 
 ### Temperature 
 ### Time 
 ### Flipping 
-## Imu 
+
+## *Imu* 
+An *imu* is a Hawaiian underground pit oven which uses steam to cook food. Other Polynesian cultures have a similar practice, including Fijian *lovo* and the Māori *hāngi*. Also similar to a New England clam bake and Chilean *curanto*. In short, you dig a hole, make a big fire with rocks in it for thermal mass, cover the fire with vegetation, then textiles (canvas & burlap), then food, then more vegetation and burlap, and finally bury with soil or sand. 
+
 ### Hole 
+| Hog Weight  | Width (ft)  | Length (ft) | Depth (ft) | 
+| ----------- | ----------- | ----------- | ---------- | 
+| 200         | 3           | 5           | 1          | 
+|             |             |             |            | 
+
 ### Wood 
+- Species: 
+  - Kaiwe 
+  - Mesquite 
+- *Note: Wood must be split and fully seasoned. Green wood will not burn and produce the requisite bed of coals to thoroughly cook the meat.* 
+
 ### Rocks 
-### Wrap 
-### Cage
+- Stone: 
+  - Pahoehoe lava
+    - Tumbled stones, found on beaches near river mouths, are exceptionally sought after 
+    - Don't step to another man's stones 
+  - Typical North American lava rock is a cinder variety, similar to Hawaiian aa lava. This does not have a high thermal 
+mass and will rapidly break down in a strong fire. Lava rock is not recommended. 
+- Size: Grapefruit through watermelon
+- Amount: enough to cover the entire *imu* area. At a minimum, 1 cubic yard.
+  - Consider enough for two layers? 
+- Wash the stones and keep them dry 
+
+#### Insertion rocks 
+Special rocks slab-sized rocks are reserved to insert into the abdominal cavity, as well as slits made into the thickest parts of the pig. Rocks are inserted while hot. 
+
 ### Vegetation 
+Traditionally, smashed banana stalk, banana leaves, and [ti](https://en.wikipedia.org/wiki/Cordyline_fruticosa) leaves are used. 
+- Substitutes: 
+  - Cabbage: In small amounts this may work, but using 125 pounds of cabbage heads will infuse your pork with a dirty gy sock flavor. 
+  - Water soaked corn husks (Iowa has a earthen oven tradition that utilizes corn husks) 
+
+### Textiles 
+Burlap, canvas, and sometimes plastic sheeting is used as protective layers to keep the pig from getting dirty. The plastic sheeting provides an extra benefit of keeping vapor inside the *imu*. 50 burlap bags may be used for a 200 pound pig. All textiles should be clean and thoroughly soaked. In addition to burlap, we use a 9x12 canvas tarp. 
+
+### Cage
+Hawaiians typically use a layer of chicken wire underneath the pig (and other food items) which assists in keep the food from falling apart when lifted out of the *imu*. This chicken wire, and any other metal, is "seasoned" by being burned in a fire before use (this burns off any galvanized or similar coating, and/or makes rust look like burnt stuff no one cares about). Instead of wire, we construct a cage out of expanded steel mesh. This cage has two drop sides and can be wired closed. Additionally, loops of 14 gauge wire are made so that a strong pole can be passed through, allowing the cage to be lifted into and out of the *imu*.
+
+### *A NOTE ON WEATHER* 
+If there is a forecast of rain, not just a hurricane, but any rain, an *imu* technique is not advisable. Moisture int he soil will draw your BTUs away from the pork and your meat will not cook. Have a backup plan.
+  - It is possible that an *imu* surrounded by exceptionally well draining soil can work in the conditions, if the *imu* is sheltered from the rain. This might be achieved by constructing the *imu* in a sand of gravel pit. 
+
+### Process 
+- Fill a clean barrel with burlap, canvas, and water 
+- Dig hole to size, keeping dirt nearby
+- Add a good layer of kindling in the bottom of the *imu* 
+- Stand a 2-3" PVC pipe in the center of the *imu* 
+- Fill *imu* with wood and extend upwards by 1 foot, piling around the PVC pipe 
+- Add rocks on top of wood 
+- When ready to light the fire, remove the pipe, splash some kerosene or the fuel of your choice around, then drop some fireworks down the hole the pipe formed. 
+- Let fire burn for a minimum of 1.5-3 hours, or until a deep bed of coals is developed.
+  - Add wood as necessary 
+- Meanwhile, prepare the pig and the cage 
+  - Lay cage flat 
+  - Put a layer of banana leaves  
+  - Put pig on next, laying on back 
+  - Position legs as necessary 
+    - I prefer forward pointed 
+  - Salt and season the pig as you should  
+  - Put a layer of banana leaves on cage drop sides 
+- Move rocks around to ensure all are equally heated 
+- When coals and rocks are sufficiently prepped, level out the rocks 
+- Put hot insertion rocks inside of pig cavity 
+- Flip pig to one side and insert rocks into shoulders and hams 
+- Flip pig to other side and insert rocks into shoulders and hams 
+- Rotate pig into belly 
+- Raise drop sides and ensure that banana leaves are positioned to cover the pig 
+- Add layer of banana leaves on top of pig 
+- Wire shut the cage 
+- Add lift out wire loops so pole can pass through 
+- Cover coals and *imu* with a 6-10" layer of smashed banana stalk (or substitute) 
+  - Something fibrous is recommended, to stand up to the coals 
+- Add a layer of banana leaves 
+- And a layer of ti leaves (or substitute)
+- If not using a cage, put down a layer of chicken wire 
+- Place pig (in cage) and other food items on the ti leaves
+- Add a layer of ti leaves 
+- Add many layers of banana leaves 
+- Add layer of soaked burlap 
+- Cover with soaked canvas 
+- If using plastic sheeting, lay that on top of everything else 
+- Being covering the *imu* with dirt, starting at the edges first. 
+- Continue covering with dirt until no steam can be seen escaping (3-6") 
+- Hope you didn't do something wrong because you can't do anything now but wait.
+
 ### Time 
+Cook 8-10 hours minimum.
+
 # Brining 
 ## Tub 
 ## Basic 
