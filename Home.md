@@ -1,19 +1,26 @@
 # Hog Selection
+
 ## Breed 
+
 ### Lard vs Bacon 
 Most farms in our area raise bacon pigs (more meat), primarily these breeds: 
 - **[Tamworth](http://www.ansi.okstate.edu/breeds/swine/tamworth/index.html/)**: Ginger coats, bacon breed. 
 - **[American Yorkshire](http://www.ansi.okstate.edu/breeds/swine/yorkshire/)**: Progeny of the English Yorkishire, AKA Large White. An old heritage, bacon breed commonly used in commercial operations. Cost: $2.00/lb LW. 
 - **[Duroc](http://www.thepigsite.com/focus/advertiser/3656/the-different-breeds-of-swine-duroc-duroc-pig-breed-duroc-gilts-sows-and-boars)**: May have taint issues, popular in Iowa due to producing well in confinement. Bacon breed. Red coated. 
 - **[Berkshire](http://www.hobbyfarms.com/berkshire-pigs-for-small-farms-2/)**: A black breed with white points. The meat has more marbling than bacon breeds, while still producing good muscle. The basis of Japanese Kurubuto pork. 
+
 ### Dehairing 
 Thicker the hair, and the more of it, expect to spend more time dehairing. Yorkshires, from our experience, dehair faster than Berkshires. Durocs put on a winter coat and moult during the summer.
+
 ## Size 
 Market size is typically 250 pounds, at which muscles are fully developed. Pigs heavier heavier than market weight being putting on a higher ratio of fat (especially true of female pigs). Maximum size of the above breeds is 500-600 pounds. 
+
 ### [Estimating size with a string](http://sugarmtnfarm.com/2006/01/13/how-to-weigh-a-pig-with-a-string/)
 Hanging Weight (pounds) = (Length * (2 * Girth )) / 400 
+
 ### [Estimating size with a stick](http://sugarmtnfarm.com/2014/01/26/measuring-pigs-with-a-stick/) 
 Market weight (250lb) hogs have an average length of 48"
+
 ### Converting from Live Weight on Down 
 [LoveLiveGrow summarizes this well](http://lovelivegrow.com/how-much-meat-from-a-pig/) 
 - **Live Weight (LW)** 
@@ -35,6 +42,7 @@ Market weight (250lb) hogs have an average length of 48"
 - **Average Calculation** 
   - LW * .4 = FW
   - 300 pound hog nets 120 pounds of pork on the table. 
+
 ## Other Factors
 - Do not pick the dominate pig 
 - Ideally, a hog ready for slaughter has not eaten in 24 hours 
@@ -70,31 +78,50 @@ Market weight (250lb) hogs have an average length of 48"
 - **Gender**: Male pigs, especially durocs, are more likely to develop [board taint](https://en.wikipedia.org/wiki/Boar_taint), which makes meat smell sort of like piss.
 
 # Slaughter 
+
 ## Stunning 
-Stunning the hog makes the killing process more humane, helping the hog to be less aware and decrease awareness of the slaughter process. There are three common ways to stun a hog. The stun will typically last 15 seconds, which gives you time to stick and bleed out. An ideal scenario is where the hog is unaware of the intended outcome and is not agitated. 
-The stun techniques are: 
+Stunning the hog makes the killing process more humane, helping the hog to be less aware and decrease awareness of the slaughter process. According to Jewish and Muslim slaughtering tradition, stunning is not acceptable. Neither is swine, so put that in your pipe and smoke it. There are three common ways to stun a hog. The stun will typically last 15 seconds, which gives you time to stick and bleed out. An ideal scenario is where the hog is unaware of the intended outcome and is not agitated. This is achieved when the hog is insensible. The techniques user are: 
+
 ### Head whack 
 Draw an imaginary line from ear to opposite key, target is the intersection, with a trajectory perpendicular to the surface. A hard blow to the head accomplishes this, but the most common ways are:
+
 ####  Hammer 
 Some people use a ball-ping hammer. We're above that. 
+
 ####  Firearm 
 Shoot from a meter away, not point blank. 
 - **.410 slug**: Larger, real nice wallop without having to be as precise as with a .22 
 - **.22 LR:** The hog brain is small, around the size of a big walnut or tangerine. To hit it right, you have to aim carefully.  
+
 ####  Captive Bolt 
 - May cost $350+ 
+
 ### Electric Shock 
-Strong current passes across the frontal lobe 
+A high frequency, low voltage current passes across the frontal lobe 
+
 ### Get it drunk 
 - Beer + cheap whiskey + sugar + corn ---> pour until they fall over drunk 
 
+### Determining insensibility 
+According to the [FAO](http://www.fao.org/docrep/003/x6909e/x6909e09.htm#b6-Bleeding), after a head whack,
+> pigs should collapse immediately. Regular breathing should cease. There should be no corneal or blink reflex, if the eye is touched. These signs of insensibility should be looked for before bleeding commences, usually when the carcass is hanging on the bleeding rail.
+
+After an electric stun, pigs should experience a 
+> “grand mal” seizure is induced which causes instant unconsciousness. This results in rigid spasms, which can last for up to 30 seconds. The animal should not be evaluated for insensibility until at least 30 seconds after electrical stunning. At no time after stunning should the animal vocalise (squeal, moo or bellow). Vocalising is a sign that the animal can still feel pain. It is normal to have leg-kicking reflexes in an animal that has been properly stunned with electricity, captive bolt or gunshot. If the animal has kicking reflexes, the head should flop like a rag doll. If it makes an attempt to raise its head, it may still be sensible. An animal showing a righting reflex must immediately be re-stunned.
+
+In general, 
+> The person assessing insensibility should concentrate on looking at the head and ignore kicking limbs. Gasping is permissible: it is a sign of a dying brain. If the tongue is hanging straight down, limp and floppy, the animal is definitely stunned: if it is curled this is a sign of possible sensibility.
+
+As for insensibility after getting the hog drunk? Beats me.
+
 ## Killing
-Goal is to get the blood out as quickly as possible. Inserting a knife into a pig, with the intention of efficiently bleeding the pig out is called a "stick."
-Two techniques: 
+Goal is to get the blood out as quickly as possible. Inserting a knife into a pig, with the intention of efficiently bleeding the pig out is called a "stick." Two techniques: 
+
 ### Carotid/Jugular Stick
 - Imagine line from back of ear along jowl; entry point should be a bottom of chin, along this line.
 - Insert knife, rack twice across spine with single entry by pivoting
 - Avoid cutting the trachea
+
 ### Heart Stick 
 - Enter on left of hog 
 - Between 4-6 rib, near armpit 
@@ -105,12 +132,15 @@ Two techniques:
 - Stabbing too deeply can cause knife to pass into lungs or other organs 
   - Only a small pierce is needed 
 - Advantage: Blood is reserved within the chest cavity and does not need to be immediately collected. 
+
 ## Bleeding Out
-Some people like to pump the blood out by moving the legs back and forth. It is unclear if this is actually does anything, or if it is a final bonding act between man and pig. Your goal here is to quickly get the blood out of the muscle with minimal animal suffering.
+Some people like to pump the blood out by moving the legs back and forth. It is unclear if this is actually does anything, or if it is a final bonding act between man and pig. Your goal here is to quickly get the blood out of the muscle with minimal animal suffering. FAO states that a horizontal bleed out is more efficient than vertical (suspended by gambrel). A head down, suspended bleed out should always be avoided.
 
 # Processing the Carcass
+
 ## Cleaning
 No one wants crap in their food. There are two methods to help you clean the carcass:
+
 A. Gambrel Method
 - Cut gambrel straps on hind hooves 
   - Slits on left and right of hoove, allowing gambrel to pass behind tendons
@@ -120,28 +150,38 @@ A. Gambrel Method
   - Depending on dehairing technique, ensure hog's low point clears the table or barrel 
 - Consider tying an additional line to hog or gambrel which can be used to move hog laterally 
   - Can be useful if dehairing with dunk technique, as this will keep the dunk water more clean and grant easier access by crew 
+
 B. Tabletop Method 
 A hog can be fully processed on a sturdy table. a 4'x8' surface works well, especially if the area has good drainage. This method is messier than a gambrel and requires more maneuvering/flopping of the carcass. It does work well for smaller pigs (<150 pounds). 
+
 ### Hose wash 
 This is just a general cleaning. Hogs can be dirty and you want clean mean. Wash the blood, dirt, and farm santorum off with a hose. If you want, a patio scrubber can keep things cleaner down the line. After the initial hose wash, the hug can then be transferred to either a gambrel or tabletop for processing.
+
 ### Dehairing 
-Dehairing is the least enjoyable part of the process. It will likely require a combination of the following methods. We normally scald with a dunk, then shave and burn where necessary. Scalding cleans the pig, removes the hair, and the skerf (outer layer of skin) should slough off. 
+Dehairing is the least enjoyable part of the process. It will likely require a combination of the following methods. We normally scald with a dunk, then shave and burn where necessary. Scalding cleans the pig, removes the hair, and the skurf (outer layer of skin) should slough off. 
+
 #### Scalding 
-Hot water and scrapers work well to remove hair from a carcass. This is preferable to burning and shaving, as when done right, the hair is stripped out, including the root. Shaving and burning can leave stubble, and burning can impart an undesirable flavor. When scalding, care must be taken not to over heat the hog and initiate the cooking process. 
+Hot water and scrapers work well to remove hair from a carcass. This is preferable to burning and shaving, as when done right, the hair is stripped out, including the root. Shaving and burning can leave stubble, and burning can impart an undesirable flavor. When scalding, care must be taken not to over heat the hog and initiate the cooking process. When the hair can be easily pulled from the flank region, hog should be immediately scraped and scraped quickly, as skin sets when it cools. 
+
 ##### Pour Over 
 - Drape towel of hog, pour boiling water over, let sit for _____.
 - Remove tower and scrap
+
 ##### Dunk 
 - Suspend the hog from a gantry and dunk into a metal 55 gallon barrel. 
   - Barrel set on concrete blocks with propane burner underneath 
   - Barrel should only be filled 60% with water 
     - More full will cause overflow with dunking hug 
   - A 60% full barrel of water can reach temperature in __ minutes using a banjo burner. 
-  - Lime helps to make hair "slip"
-    - Use 1/4 cup 
-    - Hardwood ash can substitute 
-  - Target temperature is 147F 
-    - Hotter will set the hair, making it more difficult to get out 
+  - Additives to assist in making hair "slip"
+    - Use 1/4 cup of either: 
+      - Lime 
+      - Rosin  
+      - Hardwood ash 
+  - Target temperature is 146-150F 
+    - Hotter will set the hair, making it more difficult to get out by setting the hair 
+      - Setting the hair is when the skin contracts around the hair follicle, making it more difficult to pull out. 
+    - [Some sources](http://www.aces.edu/agriculture/livestock-poultry/swine/documents/FB2265.pdf) state that a lower temperature, 140-145F is more recommended. 
     - If too hot, add cold water 
   - Keep the hog in the water for ~3 minutes at a time 
   - While the hog is dunked, circulate the water with a stick or by bobbing the carcass up and down.
@@ -152,27 +192,40 @@ Hot water and scrapers work well to remove hair from a carcass. This is preferab
   - Sharp knifes work for shaving off the finer hair 
   - Putty knives
   - Paint scrapers
+
+###### Dunk Variation - The Angled Dunk
+- Use two barrels:
+  - One for heating the water
+  - One for scalding, set into the ground, at a 45 degree angle
+- Allows for sliding a hog in and out, then dehairing on the ground or a surface in front of the angled barrel 
+
 #### Burn it off 
 - Use a propane torch to burn off the stubborn areas.
 - Burned hair stinks - minimize hair burning because this leaves stubble and isn't enjoyable. 
 - This works like you'd expect. When the flame is applied, the hair singes, burns, and curls up. Try not to concentrate the flame in a single area as you'll torch the skin. If the skin start to contract, move the flame. 
+
 #### Shave it off 
 - This technique also leaves some stubble and works best for the areas of finer hair.
+
 ### Clean the trotters
 There's a lot on the feet that you just can't get clean. For the same reason I don't want to eat a pair of my shoes (everyone steps in shit sometime), I don't want to eat a dirty trotter. And trotters are really hard to get clean. Instead of a giving the hog the salon treatment, rip off the dirty parts and clean the rest with fire.
+
 #### Toe Nails 
 Ain't nobody wants to eat these. Take them off and discard them. They are best removed with a hook, pulling downwards. You can also use a meat hook or pliers. 
+
 #### Toe Pads 
 Unless you have a weird fetish, you aren't going to put these in your mouth either. So take a pair of pliers, linesman or needle-nose, and rip these off.
-### Clean the snout
-### Clean the eyes
+
 ### Clean the ears
+Cut out the ear cavities and discard. They are full of all sorts of yuck that you can't clean out even with a Q-tip. 
+
 ## Polish it up 
 - Hawaiians have a sweet technique with salt that cleans the pig up, removing any burnt hair, ash, etc. 
   - We haven't successfully replicated this. 
 - Scrapers also work 
 - Stiff scrub brushes work 
 - Do not use steel wool 
+
 ## Evisceration 
 Once the outside is cleaned up, you can open up the carcass. The reason you clean it first is to minimize the introduction of nasty stuff to the tasty meat on the inside.
 *Note: We cook a whole hog, head included. If you aren't, skip the evisceration until after you've taken the head off.* 
@@ -181,6 +234,7 @@ Once the outside is cleaned up, you can open up the carcass. The reason you clea
 3. Cut around the bung
 
 # Breaking down the Carcass
+
 ## Head First
 Start by taking the head off.
 1. Cut from the back between head and picnic (top part of the shoulders). The cut begins a few inches behind the ears, above the spine.
@@ -190,6 +244,7 @@ Start by taking the head off.
 5. Continue slicing around the other side, until you've reached the starting point of the cut.
 6. While securely holding the head by both ears, twist the head in one direction until the vertebre/atlas join separates
 7. Use a knife to cut any remaining tissue and set aside.
+
 ## Cut around the bung 
 1. Start the cut, a few inches below the rectum, inserting the knife tip into the skin.
 2. Score a cut an 90 degree arc clockwise and counter clockwise
@@ -204,12 +259,14 @@ Start by taking the head off.
 
 ## Cut open the abdominal cavity
 *Note: This can occur concurrently with the bung cutting.* 
+
 ### Cut around the pizzle 
-*Pizzle: urinary tract, which runs just under the ski and not through the pelvis.* 
+*Pizzle: Penis, urethra, urinary tract, and all those goodies which run just under the skin and not through the pelvis.* 
 1. Find the pizzle and score an oval around it, through the skin 
 2. Score a cut from the crotch, just through the skin, down to the oval around the pizzle 
 3. Continue scoring the oval
 4. Once the pizzle and urinary tract are identified, begin extracting it from the oval side, flipping it over the hams when the base is found. 
+
 ### Opening the cavity 
 1. Continue the scoring vertical cut from the crotch down to the sternum 
 2. Score through skin, from rear to fore of carcass, all the way down to sternum 
@@ -231,6 +288,7 @@ Start by taking the head off.
 
 ## Process the Organs 
 *Do this on a clean surface, away from where you cleaned the hog.* 
+
 ### Offal 
 1. Find the gall bladder, isolate it, and remove it without puncturing it and getting nasty bile all over the place. 
 2. Remove the caul fat from the stomach and reserve 
@@ -260,17 +318,23 @@ Start by taking the head off.
 1. Using a sharp knife, shave off as much hair as possible 
 2. Use a torch to clean up remaining hair and around eyes 
 3. Use a scrub brush to polish the head up nice and clean 
-4. Rinse the head 
-5. 
+4. Rinse the head  
+
+# Inspection 
+During slaughter and processing, the hog should be inspected for abnormalities. Bruises, minor injuries, parasites in the organs, enclosed abscesses, and single tumors are frequently local conditions that can be easily removed. However, congestion or inflammation of the lungs, intestines, kidneys, inner surface of chest, or abdominal cavity and numerous yellowish or pearl-like growths scattered throughout the organs should be viewed seriously. Carcasses and viscera having such abnormalities should be examined by an expert and his opinion obtained as to the wholesomeness of the meat.
 
 # General Hog Processing
 - [How To Butcher a Pig Like Hand Hewn Farm](https://www.youtube.com/watch?v=pLj6-wkp5Mc&t) 
 - [8 minutes to process a ~100 pound pig](https://www.youtube.com/watch?v=vB9Zsqo9K3w) 
+- [FAO Guidelines for Livestock Stunning Methods](http://www.fao.org/docrep/003/x6909e/x6909e09.htm#b3-Stunning%20methods) 
+
 # Cuts 
 [Breaking a hog down](https://vimeo.com/32367993) 
+
 # General 
 - [Sugar Mountain Farm](http://http://sugarmtnfarm.com/) 
 - [Farmstead Meatsmith](https://farmsteadmeatsmith.com/) 
+
 # Recipes 
 ## Brine  
 ## Injections 
