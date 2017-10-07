@@ -249,11 +249,12 @@ Start by taking the head off.
 5. Scrape off the internal membrane 
   - The back of a butter knife will work 
   - Could try pulling intestine back and forth over an edge 
+6. Rinse and drain repeatedly until it smells clean 
 
 ### Stomach 
 1. Turn inside out 
 2. Rub with salt and scrap to remove the membrane 
-3. Rinse 
+3. Rinse and drain repeatedly until it smells clean
 
 ## Process the Head 
 1. Using a sharp knife, shave off as much hair as possible 
