@@ -1,39 +1,5 @@
 # Cooking process 
 
-## Spit 
-### Device 
-### Windblock 
-### Charcoal holders 
-### Temperature 
-### Time 
-### Turning 
-
-## Smoke 
-### Pit 
-#### Airflow 
-### Stretcher 
-### Cover 
-### Fuel 
-#### Wood 
-#### Propane 
-### Rocks 
-### Temperature 
-### Time 
-### Flipping 
-
-## Roast 
-### Pit 
-#### Airflow 
-### Stretcher 
-### Cover 
-### Fuel 
-#### Wood 
-#### Propane 
-### Rocks 
-### Temperature 
-### Time 
-### Flipping 
-
 # Brining 
 Brining is a simple process where science does the work for you. Meat isn't naturally salty, but if you put it in a salty solution, osmosis causes the meat to absorb the salty solution to create an equilibrium. In doing so, sugar and flavor comes along for the ride. 
 
