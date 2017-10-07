@@ -37,6 +37,7 @@ Market weight (250lb) hogs have an average length of 48"
   - 300 pound hog nets 120 pounds of pork on the table. 
 ## Other Factors
 - Do not pick the dominate pig 
+- Ideally, a hog ready for slaughter has not eaten in 24 hours 
 - Parasites 
   - External 
      - Lice: White eggs (nits) attached to skin, or crab looking things with a scalloped torso. 
@@ -77,8 +78,9 @@ Draw an imaginary line from ear to opposite key, target is the intersection, wit
 ####  Hammer 
 Some people use a ball-ping hammer. We're above that. 
 ####  Firearm 
-- .410 
-- .22 LR 
+Shoot from a meter away, not point blank. 
+- **.410 slug**: Larger, real nice wallop without having to be as precise as with a .22 
+- **.22 LR:** The hog brain is small, around the size of a big walnut or tangerine. To hit it right, you have to aim carefully.  
 ####  Captive Bolt 
 - May cost $350+ 
 ### Electric Shock 
@@ -220,7 +222,33 @@ Start by taking the head off.
 9. Returning to rear, run your hand along the colon and disconnect any connective tissue
 10. Reach as high as possible and grasp the colon - firmly pull it through the cavity, and flop it out the front 
 11. Use your hand and cut through all connective tissue so the intestines fall out the front 
-12. 
+12. Remove the kidneys and reserve 
+13. Continue up the digestive tract, into the diaphragm, separating connective tissue away from the esophagus 
+14. Pull the esophagus, intestines, and everything else out of the carcass and reserve for further processing.
+15. If separating the rib cage, cut through the sternum with a heavy knife or bone saw. 
+16. If separating the pelvis, cut through the bone with a heavy knife (plus leverage) or bone saw. 
+17. If separating the spine, from the back of the carcass, cut down the spine with a bone saw. 
+
+## Process the Organs 
+*Do this on a clean surface, away from where you cleaned the hog.* 
+### Offal 
+1. Find the gall bladder, isolate it, and remove it without puncturing it and getting nasty bile all over the place. 
+2. Remove the caul fat from the stomach and reserve 
+3. Remove the spleen and reserve it 
+4. Remove the liver and reserve it 
+5. Remove the heart and reserve it 
+6. Remove the lungs and reserve them 
+### Intestines 
+1. Locate the small intestines and begin separating it from the connective tissue. 
+2. Once a 6 foot section has been separated, cut it out.
+3. Rinse the inside using plugs of water from a hose 
+
+## Process the Head 
+1. Using a sharp knife, shave off as much hair as possible 
+2. Use a torch to clean up remaining hair and around eyes 
+3. Use a scrub brush to polish the head up nice and clean 
+4. Rinse the head 
+5. 
 
 # General Hog Processing
 - [How To Butcher a Pig Like Hand Hewn Farm](https://www.youtube.com/watch?v=pLj6-wkp5Mc&t) 
