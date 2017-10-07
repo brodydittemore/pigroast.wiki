@@ -1,6 +1,6 @@
 # Recipes 
 ## Brine  
-[See Brining](https://github.com/brodydittemore/pigroast/wiki#brining)
+[See Brining](https://github.com/brodydittemore/pigroast/brining)
 
 ## Injections 
 Forcing brine or flavoring into the meat speeds up the brining process and/or acceptance of flavor. It works well. Don't use a basic syringe, save that for junkies and diabetics. Likewise don't use [one of these](https://www.amazon.com/Cuisinart-CMM-232-Flavor-Injector/dp/B00N0L5NQW/ref=sr_1_sc_1?s=lawn-garden&ie=UTF8&qid=1507399658&sr=1-1-spell&keywords=cuisinart+flabor+injector) which are intended for muscle. Use one of [these badboys](https://www.amazon.com/gp/product/B000KDZ1VA/ref=oh_aui_search_detailpage?ie=UTF8&psc=1) which can pierce thick pork skin and stand up to real use. Otherwise your needle will bend and make the whole thing worthless. 
