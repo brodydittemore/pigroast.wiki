@@ -60,12 +60,12 @@ Serving a whole hog also requires a fair amount of drinking: bourbon, beer, wine
 You could serve pork by itself, but that's a little weird. 
 
 # Equipment 
-[Tools](https://github.com/brodydittemore/pigroast/wiki/tools) 
-[Building the Gantry](https://github.com/brodydittemore/pigroast/wiki/building-the-gantry) 
-[Serving Table](https://github.com/brodydittemore/pigroast/wiki/serving-table) 
-[Processing Tables](https://github.com/brodydittemore/pigroast/wiki/processing-tables)
-[Fire Pits](https://github.com/brodydittemore/pigroast/wiki/fire-pits)
-[Scalding Barrel](https://github.com/brodydittemore/pigroast/wiki/scalding-barrel) 
+## [Tools](https://github.com/brodydittemore/pigroast/wiki/tools) 
+## [Building the Gantry](https://github.com/brodydittemore/pigroast/wiki/building-the-gantry) 
+## [Serving Table](https://github.com/brodydittemore/pigroast/wiki/serving-table) 
+## [Processing Tables](https://github.com/brodydittemore/pigroast/wiki/processing-tables)
+## [Fire Pits](https://github.com/brodydittemore/pigroast/wiki/fire-pits)
+## [Scalding Barrel](https://github.com/brodydittemore/pigroast/wiki/scalding-barrel) 
 
 # [Yard Setup](https://github.com/brodydittemore/pigroast/wiki/yard-setup) 
 
