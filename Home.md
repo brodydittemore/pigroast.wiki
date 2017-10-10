@@ -61,11 +61,11 @@ You could serve pork by itself, but that's a little weird.
 
 # Equipment 
 ## [Tools](https://github.com/brodydittemore/pigroast/wiki/tools) 
-## [Building the Gantry](https://github.com/brodydittemore/pigroast/wiki/building-the-gantry) 
-## [Serving Table](https://github.com/brodydittemore/pigroast/wiki/serving-table) 
-## [Processing Tables](https://github.com/brodydittemore/pigroast/wiki/processing-tables)
-## [Fire Pits](https://github.com/brodydittemore/pigroast/wiki/fire-pits)
 ## [Scalding Barrel](https://github.com/brodydittemore/pigroast/wiki/scalding-barrel) 
+## [Building the Gantry](https://github.com/brodydittemore/pigroast/wiki/building-the-gantry) 
+## [Processing Tables](https://github.com/brodydittemore/pigroast/wiki/processing-tables) 
+## [Serving Table](https://github.com/brodydittemore/pigroast/wiki/serving-table) 
+## [Fire Pits](https://github.com/brodydittemore/pigroast/wiki/fire-pits) 
 
 # [Yard Setup](https://github.com/brodydittemore/pigroast/wiki/yard-setup) 
 
