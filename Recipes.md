@@ -52,6 +52,9 @@ Pork bones + Onions + Apply Juice + Dry Rub. This pork jelly has been one of the
 - [Bopis Recipe 1](http://panlasangpinoy.com/2010/11/29/bopis-pulutan-recipe/)
 
 ### Kidneys 
+- [Devilled Kidneys](https://www.rivercottage.net/recipes/devilled-kidneys) 
+- [Kidneys in Sherry](https://www.theguardian.com/lifeandstyle/2015/feb/19/offal-recipes-ox-cheek-pie-oxtail-soup-tongue-10-best)
+
 ### Liver 
 ### Bladder 
 ### Spleen 
