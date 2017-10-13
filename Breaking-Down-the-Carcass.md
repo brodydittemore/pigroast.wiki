@@ -66,7 +66,9 @@ Start by taking the head off.
 7. Remove the stomach and reserve it 
 
 ### Intestines 
-*Notes: This [FAO publication](http://www.fao.org/docrep/010/ai407e/AI407E20.htm) is a good source of info on intestines.*  
+*Notes: These are good sources on processing the intestines: 
+  - [FAO publication](http://www.fao.org/docrep/010/ai407e/AI407E20.htm)
+  - [Butcher's Apprentice - Hog Casings from Scratch](https://butchersapprentice.wordpress.com/2010/11/26/hog-casings-from-scratch/)*  
 1. Locate the small intestines and begin separating it from the connective tissue. 
 2. Once a 6 foot section has been separated, cut it out.
 3. Rinse the inside using plugs of water from a hose 
