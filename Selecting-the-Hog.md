@@ -32,13 +32,14 @@ Market weight (250lb) hogs have an average length of 48"
   - AKA: Hot Carcass Weight (HCW), rail weight 
   - Definition: Post dehairing/evisceration; A cleaned pig. 
     - [Carcass Composition](http://www.fao.org/docrep/004/T0279E/T0279E05.htm): 
-      - | Item | Carcass (%) | 
-        | ---- | ----------- | 
-        | Lean Muscle | 50 | 
-        | Fat | 32 |  
-        | Bone | 18 |
+      - | Item        | Carcass (%) | 
+        | ----------- | ----------- | 
+        | Lean Muscle | 50          | 
+        | Fat         | 32          |  
+        | Bone        | 18          |
+      - This does not include Blood: 3-3.5% of LW 
 - **Final Weight (FW)** 
-  - 57% of LW (43-76%)
+  - 57% of LW (43-76%) 
   - AKA: Take-home weight, Retail weight, or the stuff you get to eat; 
   - Definition: fully processed and cut, not including trim, moisture lose, etc. This is what you can serve or re-sell. 
   - Notes: 65% of HW; a 300lb pig will take up 3.1 cubic feet in a freezer. 
