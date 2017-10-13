@@ -1,0 +1,13 @@
+# 2011 Notes 
+- Fire needs to burn complete out before placing pig 
+  - 3 hours not nearly enough 
+  - Increase air intake to increase combustion? 
+- Pit 
+  - 3.5 x 5.5 x 3.5 was good size 
+  - Field stone did crack, but did not seem too problematic 
+- Rub and technique added great flavor and texture 
+- Pig was on at 1am 
+  - 1.5 hours behind schedule, due to leaving farm/arriving home 1.5 hours late 
+- Anticipate drive to farm taking 1.5 hours with traffic 
+- Backdraft burned the pig up 
+  - How to eliminate? 
