@@ -72,8 +72,8 @@ You could serve pork by itself, but that's a little weird.
 # [Resources](https://github.com/brodydittemore/pigroast/wiki/resources) 
 
 # Notes From Past Years 
-**[[Notes (2011)]]** 
-**[[Notes (2012)]]** 
-**[[Notes (2013)]]** 
-**[[Notes (2015)]]** 
-**[[Notes (2016)]]** 
+#### [[Notes (2011)]] 
+#### [[Notes (2012)]] 
+#### [[Notes (2013)]] 
+#### [[Notes (2015)]] 
+#### [[Notes (2016)]] 
