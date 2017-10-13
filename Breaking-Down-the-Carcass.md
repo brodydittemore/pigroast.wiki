@@ -12,6 +12,8 @@ Start by taking the head off.
 
 ## Cut around the bung 
 1. Start the cut, a few inches below the rectum, inserting the knife tip into the skin.
+  a. If your pig is a female it has an extra hole by the bung, that's a vagina. 
+  b. Cut around that too.
 2. Score a cut an 90 degree arc clockwise and counter clockwise
 3. Continue scoring this arc until you pass through the fat layer and expose the ham muscle
 4. Run the knife tip between the fat and muscle layers, continuing the arc, but angling towards the centerline/crotch
@@ -25,8 +27,8 @@ Start by taking the head off.
 ## Cut open the abdominal cavity
 *Note: This can occur concurrently with the bung cutting.* 
 
-### Cut around the pizzle 
-*Pizzle: Penis, urethra, urinary tract, and all those goodies which run just under the skin and not through the pelvis.* 
+### Cut around the pizzle (males) 
+*Pizzle: Penis, urethra, urinary tract, and all those goodies which run just under the skin and not through the pelvis. Even though your pig doesn't have dangling balls, your pig might still have a pizzle because of the magic of castration. Female pigs have a thing called vagina, or "hoo hoo." A vagina is different looking - learn the difference.* 
 1. Find the pizzle and score an oval around it, through the skin 
 2. Score a cut from the crotch, just through the skin, down to the oval around the pizzle 
 3. Continue scoring the oval
@@ -64,6 +66,7 @@ Start by taking the head off.
 7. Remove the stomach and reserve it 
 
 ### Intestines 
+*Notes: This [FAO publication](http://www.fao.org/docrep/010/ai407e/AI407E20.htm) is a good source of info on intestines.*  
 1. Locate the small intestines and begin separating it from the connective tissue. 
 2. Once a 6 foot section has been separated, cut it out.
 3. Rinse the inside using plugs of water from a hose 
