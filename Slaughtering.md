@@ -36,14 +36,14 @@ In general,
 As for insensibility after getting the hog drunk? Beats me.
 
 ## Killing
-Goal is to get the blood out as quickly as possible. Inserting a knife into a pig, with the intention of efficiently bleeding the pig out is called a "stick." Two techniques: 
+Goal is to get the blood out as quickly as possible. Inserting a knife into a pig, with the intention of efficiently bleeding the pig out is called a "stick." Three techniques: 
 
-### Carotid/Jugular Stick
+### Carotid/Jugular Spear Stick
 - Imagine line from back of ear along jowl; entry point should be a bottom of chin, along this line.
 - Insert knife, rack twice across spine with single entry by pivoting
 - Avoid cutting the trachea
 
-### Heart Stick 
+### Heart Spear Stick 
 - Enter on left of hog 
 - Between 4-6 rib, near armpit 
   - Can feel a strong pulse/heartbeat 
@@ -54,5 +54,30 @@ Goal is to get the blood out as quickly as possible. Inserting a knife into a pi
   - Only a small pierce is needed 
 - Advantage: Blood is reserved within the chest cavity and does not need to be immediately collected. 
 
+### Neck Gash Cut 
+- A cut is made around the entire neck, through all tissue and blood vessels but not bone.
+- The head is then twisted and removed. 
+
 ## Bleeding Out
-Some people like to pump the blood out by moving the legs back and forth. It is unclear if this is actually does anything, or if it is a final bonding act between man and pig. Your goal here is to quickly get the blood out of the muscle with minimal animal suffering. FAO states that a horizontal bleed out is more efficient than vertical (suspended by gambrel). A head down, suspended bleed out should always be avoided.
+Some arbattoir pump the blood out by moving the legs back and forth, others while perform chest compressions. It is unclear if this is actually does anything, or if it is a final bonding act between man and pig. Your goal here is to quickly get the blood out of the muscle with minimal animal suffering. 
+
+FAO states that a horizontal bleed out is more efficient than vertical (suspended by gambrel). This same publication states that a head down, suspended bleed out should be avoided as it does not expedite the removal of blood from the head. This may be because shifting of organs puts unnatural pressure on the circulatory system, slowing the removal of blood. However, the literature is not conclusive. According to [Kirton and Woods](http://www.tandfonline.com/doi/pdf/10.1080/00288233.1977.10427358?cookieSet=1), a neck gash cut is the the fastest method for bleed out [this study was performed on lambs], as shown in the table below:  
+
+| Item                | Neck Gash Cut | Spear Stick (Horizontal) | Spear Stick (Vertical) | 
+| ------------------- | ------------- | -------------------------| ---------------------- |
+| Blood (kg)          | 1.68          | 1.47                     | 1.48                   | 
+| Bleeding time (sec) | 92.2          | 111.0                    | 102.5                  |
+
+Kirton and Woods conclude with:  
+> Although efficiency of bleeding is claimed to have an important bearing on the keeping quality of the carcass (Thornton & Gracey 1974), Pearson (1972) and Anon. (1975) have questioned why the presence of sterile blood in a carcass should affect the keeping quality. Pearson (1972) suggested that leaving blood in the carcass will increase yield of edible protein, so the slightly reduced volume of blood from spear-stuck animals might be an advantage of the method. 
+
+Furthermore, 
+> The slightly increased bleeding times of spear-stuck animals is of little practical significance because the actual increase is quite small. 
+
+### Blood Collection 
+To collect blood, from a neck spear stick or gash, use clean container such as a mixing bowl. A pig will have an [estimated 77mL per kg of blood](https://web.archive.org/web/20110606212907/http://www.drexelmed.edu/documents/ULAR/IACUC_drugs.pdf) - that's 2.25 gallons for a market weight pig. Immediately after collection, the blood should be strained and stirred frequently. Then add 5% of salt per weight (e.g., 5g salt for 100g of blood), stir well, and refrigerate. Blood can be held out if the body for the following temp/times before bacteriological growth reaches unacceptable levels:
+
+| Temperature (C) | Time (Hrs) | 
+| --------------- | ---------- |
+| 35              | 4-8        | 
+| 2-3             | 96         | 
