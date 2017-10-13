@@ -1,0 +1,33 @@
+# 2015 Notes 
+- Fire pits were great
+- Smores!
+- Cinder block and 2x benches
+- Pig closer to food
+- Plates and utensils by pig
+- Light by pig
+- Make a bar
+- Torches
+- Go Cuban
+- Two smaller pigs?
+- October was good
+- Work timing sucked
+- Pig best flavor yet
+- Picnic table
+- Too much beer
+- Hot tub still good idea
+- Drinks better advertised
+- Better trash and recycling, labels
+- Interlude music 
+- Paid 450 for band
+- 150 people
+- 130 adults
+- 20 kids
+- More nonalcoholic drink
+- One fire pit has a pretty design on it
+- Kids had fun in planter
+- 4pm start time was good
+- Two pigs, staggered?
+- Large, written to do list with sharpie.
+- No one reads the invite- just do basic info
+- Instructions for tasks, such as lights, brine tub, yard setup, 
+- Lunch is important
