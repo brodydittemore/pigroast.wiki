@@ -26,3 +26,36 @@ Pork bones + Onions + Apply Juice + Dry Rub. This pork jelly has been one of the
 ## Rubs 
 
 ## Sauces 
+
+## Blood Use 
+### [Blood Sausage](http://www.meatsandsausages.com/sausage-types/blood-sausage) 
+### [Sangre Frita con Cebolla, Piñones y Orégano](https://www.youtube.com/watch?v=-uk7i_lqr7I)
+### Blood Stew
+### Haggis
+
+## Head 
+### Head Cheese/Brawn 
+### Jowls 
+### Tongue 
+### Ears 
+
+## Offal 
+### General 
+- Scrapple
+- Caltaboş
+
+### Pluck (Heart, Lungs) 
+#### Lungs 
+- Baga
+#### Heart 
+#### Both
+- [Bopis Recipe 1](http://panlasangpinoy.com/2010/11/29/bopis-pulutan-recipe/)
+
+### Kidneys 
+### Liver 
+### Bladder 
+### Spleen 
+### Stomach 
+### Large Intestines 
+### Small Intestines 
+### Middles 
