@@ -1,0 +1,40 @@
+# 2013 Notes 
+- Left DC at 2:15pm in Joel's truck, with Naty and Samuel
+- On farm at 5:20pm. Lost time to traffic and truck issues (80 min).
+- Pigs not in position to pick from until 6:00pm
+- Pancho disappeared until 6:30
+- Killed at 6:45pm
+- Tied up leg for kill
+- Hit lung, lost all blood
+- Lost time waiting for Pancho to return, maybe 35 minutes
+- Lost time to corral pigs, 30
+- Left farm at 7:15pm
+- Pig had lots of ticks, noticed past kill. And weird white protrusions
+- Other good options were 270 or 325
+- Travel time to farm is 75 minutes
+- Did not use gasket
+- Reduced inlet air with rock
+- 385/106 front, 352/100 back at 350am
+- Added 15 pounds of soaked hickory chunks at start
+- Pig was ready at first check in the morning
+- Let rest, and then puled in advance of serving
+- Injected pig with pork jelly before smoking (this worked very well!)
+- Started scalding at 10:25pm
+- Gutting ~12am
+- Gutting done ~12:30am
+- Rub and start on stretcher ~12:50am
+- Finish securing pig to stretcher at 1:15am
+- Pig in pit and cover on at ~1:20am
+- Pig out of pit at 7:00am
+- Reached temperature, skin blackened (color, not really burnt)
+- Picked and reserved in oven at 8:30am
+- 90+ people at 6pm
+- Sparse at 11pm
+- Pig was almost too wide for the pit in its position on stretcher (legs out wide to sides)
+- Should start fire earlier, let coals get to more moderate level
+- And/or provide more exhaust with vent holes?
+- Consider a stretcher sandwich: attach mesh to stretcher. Create second stretcher (identical to first), with mesh too.. - - Instead of copper wire, use bolts with wingnuts and connect the twio stretchers together, with pig in the middle. 10 bolts to secure body. U-Bolts to secure stretchers. Would need really fat fender washers.
+- Still need more tenderness
+- And smoke flavor
+- After kill and for transport, maybe try securing legs into desired forward/backward position using a 2x4 with eye hooks, and secure 2x4 to body of pig too.
+- Next time, pull legs front legs forward and rear legs backward.
