@@ -1,0 +1,59 @@
+# 2012 Notes 
+- Reduce dry rub by 33-50% (MADE CHANGE TO RECIPE, REDUCING FROM 20x to 12x)
+- No one goes for the mustard sauce - don't make it next year
+- BBQ sauce amount is ok
+- Skin was rubbery, probably from long cook time
+- Pig went on at 1:30am
+- Pig was done ~5pm
+- Broiled skin with coals on lid for ~30 min
+- Meat was a little dry
+- Hams and shoulders maybe could have cooked longer
+- Belly and rib meat was perfect
+- 250lb pig, on hoof
+- 66-75% eaten
+- Served by letting people pick
+- Gutting took longer than expected
+- Sharpen knives for cleaning!
+- Hacked off trotters to make cleaning easier
+- Grease shield did not fit into pit
+- Make handles for lid
+- Make better handles for stretcher
+- Adjust pit to lid fits tigher
+- Used foil on lid/pit edge to reduce airflow
+- Had two openings, ~1.5x18" for air flow at top
+- Need to use more smoke
+- Stove pipe/ramrod delivery worked very well. Could improve with pit at inside end, so coals and saw dust would drop into
+- Used cherry sawdust for smoke
+- Pushed hot coals and damp sawdust into pipe to create smoke
+- Started fire at ~12pm, last wood added at 9pm
+- Used split logs of seasoned black walnut for fire
+- Also burned scraps (pine and lath)
+- Cleaned on parking pad
+- Served/prepped at bottom of stairs
+- Torches worked well
+- Make 8 more torches
+- A big, central torch would be useful
+- Put out picnic blankets
+- Make more water available for dogs
+- Kid play area?
+- Guts need to be disposed of Friday or Saturday
+- Pig and sides need to be closer together
+- Buy personal beer tap
+- Have two trash cans and two recycle cans
+- Pre and post band music!
+- Automated fire balloon release (of lots!) would be fucking awesome
+- Lunch and breakfast before hand are important
+- Water lawn morning of
+- Setup games
+- Checked pig every 3 hours at night
+- Added coals through smoke tube in adjuste cuban technique
+- Added coals ~45 min
+- Did not add coals until ~10am
+- 10am temps were 126 pig and 175 pit
+- For firewood, used ~2.5'x3.5'x3' stack?
+- For stab, curl trotter up and bend back - where the toe tip is, stab inward
+- You can feel the heart beat
+- Stab straight inward
+- Band cost $400 (Split String Soup)
+- Guests put in $180 for band
+- Band was really good
