@@ -1,5 +1,8 @@
 # Slaughtering
 
+## Location 
+Slaughtering should be done in as clean a location as possible and aware from other pigs. You may be required to use a kill chute/cage. Consider the next steps in your process, such as bleeding out, washing, and evisceration. Ideally, you do not want to carry the carcass all over the place, but instead, do this in close proximity. If you are performing a horizontal bleed out and collecting the blood, you will need to elevate the body, lower the head, and put a collection container. A stack of pallets, a tailgate, a sturdy table, or gambrel hells with this, but you will need to move quickly - from stun to 90% bleed out only takes 75 seconds. 
+
 ## Stunning 
 Stunning the hog makes the killing process more humane, helping the hog to be less aware and decrease awareness of the slaughter process. According to Jewish and Muslim slaughtering tradition, stunning is not acceptable. Neither is swine, so put that in your pipe and smoke it. There are three common ways to stun a hog. The stun will typically last 15 seconds, which gives you time to stick and bleed out. An ideal scenario is where the hog is unaware of the intended outcome and is not agitated. This is achieved when the hog is insensible. The techniques user are: 
 
@@ -58,7 +61,7 @@ Goal is to get the blood out as quickly as possible. Inserting a knife into a pi
 - A cut is made around the entire neck, through all tissue and blood vessels but not bone.
 - The head is then twisted and removed. 
 
-## Bleeding Out
+## Bleeding Out 
 Some arbattoir pump the blood out by moving the legs back and forth, others while perform chest compressions. It is unclear if this is actually does anything, or if it is a final bonding act between man and pig. Your goal here is to quickly get the blood out of the muscle with minimal animal suffering. 
 
 FAO states that a horizontal bleed out is more efficient than vertical (suspended by gambrel). This same publication states that a head down, suspended bleed out should be avoided as it does not expedite the removal of blood from the head. This may be because shifting of organs puts unnatural pressure on the circulatory system, slowing the removal of blood. However, the literature is not conclusive. According to [Kirton and Woods](http://www.tandfonline.com/doi/pdf/10.1080/00288233.1977.10427358?cookieSet=1), a neck gash cut is the the fastest method for bleed out [this study was performed on lambs], as shown in the table below:  
