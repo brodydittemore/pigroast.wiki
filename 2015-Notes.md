@@ -1,4 +1,19 @@
 # 2015 Notes 
+- Coal later after 3.5 hours was 6-9
+- Kill timeline sucked as again
+- Price went from 1.8 to 2.5
+- Total wine and 1 keg was awesome deal
+- Meat hooks
+- Gantry worked well, but pig was not as hair set when pig touched barrel side
+- Gantry stability could be improved
+- String lights in tree was pain
+- No large round and huge chunks of wood in fire!!!
+- Ideally, split wood
+- Wood was green, red oak
+- Big logs still going at 610, min change
+- Rock added 620
+- Pig on 642
+- Buy another set of bell scrapers
 - Fire pits were great
 - Smores!
 - Cinder block and 2x benches
