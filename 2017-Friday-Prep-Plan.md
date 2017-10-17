@@ -6,7 +6,7 @@ By now, there's been a slew of [[advance-preparations]] made. All that's left is
 - Dehairing tools are near the scalding area 
 - Injection tools are in the kitchen 
 - Pliers for the cleaning are in the scalding area 
-- [Gantry]() and [gambrel]() are secured 
+- [Gantry](https://github.com/brodydittemore/pigroast/wiki/Building-the-Gantry) and [gambrel]() are secured 
 - Propane tank is full 
 - Propane burner operates 
 - Banana leaves are thawed and near preparation table 
