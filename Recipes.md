@@ -29,9 +29,9 @@ Pork bones + Onions + Apply Juice + Dry Rub. This pork jelly has been one of the
 - Method: 
 
 ## Rubs 
-### Salt 
-### Basic 
-### Cochinita 
+### Salt Rub 
+### Basic Rub 
+### Cochinita Rub 
 
 ## Sauces 
 
