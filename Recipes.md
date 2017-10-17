@@ -37,9 +37,12 @@ Pork bones + Onions + Apply Juice + Dry Rub. This pork jelly has been one of the
 
 ## Blood Use 
 ### [Blood Sausage](http://www.meatsandsausages.com/sausage-types/blood-sausage) 
-### [Sangre Frita con Cebolla, Piñones y Orégano](https://www.youtube.com/watch?v=-uk7i_lqr7I)
-### Blood Stew
-### Haggis
+- [Blood Sausage Recipe 1]() 
+- [Boudin]() 
+### Sangre Frita 
+- [Sangre Frita con Cebolla, Piñones y Orégano](https://www.youtube.com/watch?v=-uk7i_lqr7I)
+### Blood Stew 
+### Haggis 
 
 ## Head 
 ### Head Cheese/Brawn 
@@ -56,7 +59,8 @@ Pork bones + Onions + Apply Juice + Dry Rub. This pork jelly has been one of the
 #### Lungs 
 - Baga
 #### Heart 
-#### Both
+#### Both 
+##### Bopis 
 - [Bopis Recipe 1](http://panlasangpinoy.com/2010/11/29/bopis-pulutan-recipe/)
 
 ### Kidneys 
