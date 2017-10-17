@@ -84,3 +84,5 @@ To collect blood, from a neck spear stick or gash, use clean container such as a
 | --------------- | ---------- |
 | 35              | 4-8        | 
 | 2-3             | 96         | 
+
+### Blood Collection Container 
