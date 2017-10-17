@@ -63,25 +63,45 @@ If there is a forecast of rain, not just a hurricane, but any rain, an *imu* tec
   - It is possible that an *imu* surrounded by exceptionally well draining soil can work in the conditions, if the *imu* is sheltered from the rain. This might be achieved by constructing the *imu* in a sand of gravel pit. 
 
 ### Process 
+
+#### Prep the vegetation and textiles
 - Fill a clean barrel with burlap, canvas, and water 
-- Dig hole to size, keeping dirt nearby
+- Mash any fibrous vegetation with a sledge 
+
+#### Dig the *imu* 
+- Dig hole to size
+  - Hole size shouldn't be much bigger than the pig carcass 
+    - 5' long by 2.5' wide and 2' deep is a good aim 
+  - If possible, do this in advance so that the *imu* can dry out. 
+- Keep the dirt nearby, where it will not be compressed 
+
+#### Prepare the Fire
 - Add a good layer of kindling in the bottom of the *imu* 
 - Stand a 2-3" PVC pipe in the center of the *imu* 
 - Fill *imu* with wood and extend upwards by 1 foot, piling around the PVC pipe 
 - Add rocks on top of wood 
+
+### Light the Fire
 - When ready to light the fire, remove the pipe, splash some kerosene or the fuel of your choice around, then drop some fireworks down the hole the pipe formed. 
 - Let fire burn for a minimum of 2.5-4 hours, or until a deep bed of coals is developed.
   - Add wood as necessary 
-- Meanwhile, prepare the pig and the cage 
-  - Lay cage flat 
-  - Put a layer of banana leaves  
-  - Put pig on next, laying on back 
-  - Position legs as necessary 
-    - I prefer forward pointed 
-  - Salt and season the pig as you should  
-  - Put a layer of banana leaves on cage drop sides 
+
+### Prepare the Cage 
+- Lay cage flat 
+- Put a layer of wet burlap 
+- Put a layer of banana leaves  
+- Put pig on next, laying on back 
+- Position legs as necessary 
+  - I prefer forward pointed 
+- Salt and season the pig as you should  
+- Put a layer of banana leaves on cage drop sides 
+
+### Maintaining the Fire 
+- Add wood as necessary 
 - Move rocks around to ensure all are equally heated 
 - When coals and rocks are sufficiently prepped, level out the rocks 
+
+### Final Pig Prep 
 - Put hot insertion rocks inside of pig cavity 
 - Flip pig to one side and insert rocks into shoulders and hams 
 - Flip pig to other side and insert rocks into shoulders and hams 
@@ -90,6 +110,8 @@ If there is a forecast of rain, not just a hurricane, but any rain, an *imu* tec
 - Add layer of banana leaves on top of pig 
 - Wire shut the cage 
 - Add lift out wire loops so pole can pass through 
+
+### Begin The Layering 
 - Cover coals and *imu* with a 6-10" layer of smashed banana stalk (or substitute) 
   - Something fibrous is recommended, to stand up to the coals 
 - Add a layer of banana leaves 
@@ -101,9 +123,9 @@ If there is a forecast of rain, not just a hurricane, but any rain, an *imu* tec
 - Add layer of soaked burlap 
 - Cover with soaked canvas 
 - If using plastic sheeting, lay that on top of everything else 
-- Being covering the *imu* with dirt, starting at the edges first. 
+- Begin covering the *imu* with dirt, starting at the edges first. 
 - Continue covering with dirt until no steam can be seen escaping (3-6") 
 - Hope you didn't do something wrong because you can't do anything now but wait.
 
 ### Time 
-Cook 8-10 hours minimum.
+Cook 8-10 hours minimum. 
