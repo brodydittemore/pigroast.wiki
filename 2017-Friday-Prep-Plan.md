@@ -1,4 +1,21 @@
-But now, there's been a slew of [[advance-preparations]] made. All that's left is the pig and cooking it. We start the day at 9am when 2-6 folks meet at the house. The [scalding barrel]() is filled 2/3rd with water and a half cup of lime, and will be tended by one person who stays behind and heat the water to 147F. If we are lucky, there are donuts, [[musubi]], and maybe a nip of bourbon to be had before driving to [Wagon Wheel Ranch]() in [Mt. Airy, MD](). It's a 45-60 minute drive.
+But now, there's been a slew of [[advance-preparations]] made. All that's left is the pig and cooking it. We start the day at 9am when 2-6 folks meet at the house. The [scalding barrel]() is filled 2/3rd with water and a half cup of lime, and will be tended by one person who stays behind and heat the water to 147F. A check is made to ensure that: 
+- Scalding towel land pour out are near the scalding area 
+- Dehairing tools are near the scalding area 
+- Injection tools are in the kitchen 
+- Pliers for the cleaning are in the scalding area 
+- Gantry and gambrel are secured 
+- Propane tank is full 
+- Propane burner operates 
+- Banana leaves are thawed and near preparation table 
+- Burlap is soaking 
+- Two tarps are near preparation table 
+- Cage is clean and near preparation table 
+- Three trash bags are near scalding area 
+- 6 small Ziploc bags are near scalding area 
+- 6 large Ziploc bags are near scalding area 
+- Beer is ok on ice 
+
+If we are lucky, there are donuts, [[musubi]], and maybe a nip of bourbon to be had before driving to [Wagon Wheel Ranch]() in [Mt. Airy, MD](). It's a 45-60 minute drive.
 
 After arriving on the farm, we track down Pancho, the Farm Manager. He will round up 20 pigs from a forested paddock and lead them to a corral. From there, a pig is [[selected]] and isolated from the herd and weighed in a cage. The [live weight]() is noted and will determine the [price that]() is paid later. The picnic, shoulder, Joel, and Bradstreet if the pig is washed down with a water and a rag to reduce contamination during the kill. Ideally, the pig will be released into the corral by itself and given a few minutes to settle down. During that time, a .22 rifle, sticking knife, pallet, and [blood collection]() bowl, and whisk are readied near the corral or cage. 
 
@@ -22,7 +39,7 @@ Difficult hair areas can be dealt with by:
 - placing a towel over the area and porting scalding water over the towel. Towel remains in place until hair slips and can be scrapped. 
 - shaving with a sharp knife. 
 
-After all possible hair has been scrapped the toe nails are removed and then the pig is thoroughly rinsed and cleaned with scrub brushes.
+After all possible hair has been scrapped the toe nails and toes pads are removed and then the pig is thoroughly rinsed and cleaned with scrub brushes.
 
 Scalding barrel is emptied with a siphon into the alley, contents then washed away with hose water. The scalding barrel is then washed, removed from processing area, and turned upside down to dry.  Any other scalding equipment is also removed and stored. 
 
