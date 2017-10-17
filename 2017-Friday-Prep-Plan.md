@@ -26,6 +26,8 @@ After all possible hair has been scrapped the toe nails are removed and then the
 
 Scalding barrel is emptied with a siphon into the alley, contents then washed away with hose water. The scalding barrel is then washed, removed from processing area, and turned upside down to dry.  Any other scalding equipment is also removed and stored. 
 
+The head is removed and sent to the kitchen for [head cleaning]() and turning into headcheese. 
+
 The pig is then lowered for improved access to the pelvic region and the [evisceration process]() begins. As soak is removed, it is set aside, immediately processed, or discarded: 
  
 | Offal | Action | More process | 
