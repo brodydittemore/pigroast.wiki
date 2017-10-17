@@ -61,7 +61,7 @@ Next, the pig is thoroughly rinsed and cleaned with scrub brushes.
 
 Scalding barrel is emptied with a siphon into the alley, contents then washed away with hose water. The scalding barrel is then washed, removed from processing area, and turned upside down to dry.  Any other scalding equipment is also removed and stored. 
 
-The [head is removed](https://github.com/brodydittemore/pigroast/wiki/Breaking-Down-the-Carcass#head-first) and sent to the kitchen for [head cleaning](https://github.com/brodydittemore/pigroast/wiki/Breaking-Down-the-Carcass#process-the-head) and turning into headcheese. 
+The [head is removed](https://github.com/brodydittemore/pigroast/wiki/Breaking-Down-the-Carcass#head-first) and sent to the kitchen for [head cleaning](https://github.com/brodydittemore/pigroast/wiki/Breaking-Down-the-Carcass#process-the-head) and turning into [headcheese](https://github.com/brodydittemore/pigroast/wiki/Recipes#head-cheesebrawn). 
 
 The pig is then lowered for improved access to the pelvic region and the [evisceration process](https://github.com/brodydittemore/pigroast/wiki/Breaking-Down-the-Carcass#evisceration) begins. As offal is removed, it is set aside, immediately processed, or discarded: 
  
@@ -85,6 +85,8 @@ Someone is sent for 6 bags of ice.
 
 [Intestines](https://github.com/brodydittemore/pigroast/wiki/Breaking-Down-the-Carcass#intestines) and [stomach](https://github.com/brodydittemore/pigroast/wiki/Breaking-Down-the-Carcass#stomach) are further processed. 
 
+**Question**: How many trotters need to be removed for offal recipes? 1 for headcheese? An aspic? Anything else? 
+
 Next, the carcass is seasoned, prepared for cooking, and then out on ice. 
 1. On another preparation table, two tarps and then the open cage are positioned. 
 2. 3 layers of wet burlap are placed on the case. 
@@ -97,3 +99,10 @@ Next, the carcass is seasoned, prepared for cooking, and then out on ice.
 9. Ice is put around the tarp/cage.
 10. Second top is closed and secured. 
 11. Pig is left to rest. 
+
+The last parts of the day involve using and preserving the offal. Primarily, we will make blood sausage. This will utilize the pig's blood and some intestine. Other offal, will need to be cleaned or refrigerated for use on Saturday or later. 
+- [Blood Sausage](https://github.com/brodydittemore/pigroast/wiki/Recipes#blood-sausage): blood  
+- [Terrine](https://github.com/brodydittemore/pigroast/wiki/Recipes#terrine) wrapped in caul fat, with liver  
+  - **To be made on Saturday: ** 
+  - [Bopis](https://github.com/brodydittemore/pigroast/wiki/Recipes#bopis): heart, lungs, and liver   
+  - [Sangre Frita](https://github.com/brodydittemore/pigroast/wiki/Recipes#sangre-frita): blood 
