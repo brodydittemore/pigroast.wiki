@@ -26,32 +26,21 @@ After all possible hair has been scrapped the toe nails are removed and then the
 
 Scalding barrel is emptied with a siphon into the alley, contents then washed away with hose water. The scalding barrel is then washed, removed from processing area, and turned upside down to dry.  Any other scalding equipment is also removed and stored. 
 
-The pig is then lowered for improved access to the pelvic region and the evisceration process begins. 
-1. Bung is cut out and tied 
-2. Pizzle, if make, is for out and flipped over. 
-3. Intestinal cavity is opened. 
-4. Intestine/abdominal connective tissue is disconnected. 
-5. Diaphragm is cut into. 
-6. Pluck and ____ connective tissue is disconnected. 
-7. Pig is raised for head access. 
-8. Head is removed. 
-9. Neck connective tissue is disconnected. 
-10. Organs and digestive track are removed. 
-11. Kidneys are removed from abdominal cavity and reserved. 
-12. Offal is separated for further processing. 
-  - A. Gall bladder discarded 
-  - B. Bladder is reserved 
-  - C. Large and small intestine are tied and separated 
-  - D. Large intestine is removed and reserved 
-  - E. Small intestine is removed and reserved 
-  - F. Stomach is removed 
-  - G. Caul fat is removed from stomach 
-  - H. Stomach and caul fat are reserved 
-  - I. Heart is removed and reserved 
-  - J. Lungs are removed and reserved 
-  - K. Liver is removed and reserved 
-  - L. Spleen is removed and ______ 
-12. Cavity is rinsed out with water 
+The pig is then lowered for improved access to the pelvic region and the [evisceration process]() begins. As soak is removed, it is set aside, immediately processed, or discarded: 
+| Offal | Action | 
+| ----- | ------ | 
+| Gall bladder | Discard | 
+| Bladder | Empty, wash, ice | 
+| Large intestine | hosed out, bagged, ice | 
+| Small intestine | hosed out, bagged, ice | 
+| Caul fat | bagged | 
+| Stomach | hosed out, bagged, ice | 
+| Lungs | bagged | 
+| Heart | bagged | 
+| Liver | bagged | 
+| Spleen | ? | 
+
+Cavity is rinsed out with water 
 
 Next, the carcass is seasoned, prepared for cooking, and then out on ice. 
 1. On another preparation table, two tarps and then the open [cage]() are positioned. 
