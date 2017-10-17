@@ -9,7 +9,7 @@ Forcing brine or flavoring into the meat speeds up the brining process and/or ac
 You inject the carcass with whatever brine you are using. You may need to filter the brine if you have chunks of stuff that won't fit through the needle. 
 
 ### Pork Jelly 
-#### Basic 
+#### Basic Jelly 
 Pork bones + Onions + Apply Juice + Dry Rub. This pork jelly has been one of the best things we've come up with. The flavor profile is basic and general, making it useful and adaptable for whatever end goal you have. For a market weight pig, the following recipe should give you plenty of stuff to inject. Concocting this will cost you about $20 - it is well spent, especially if you do not brine. If you are brining, you can do this too. 
 - Ingredients: 
   - Pork Bones: 50oz
@@ -24,7 +24,7 @@ Pork bones + Onions + Apply Juice + Dry Rub. This pork jelly has been one of the
   4. Simmer that for a long time, until the collagen from the bones starts to thicken everything up. 
   5. Finish by adding 1/2 cup of dry rub 
 
-#### Cochinita 
+#### Cochinita Jelly 
 - Ingredients: 
 - Method: 
 
