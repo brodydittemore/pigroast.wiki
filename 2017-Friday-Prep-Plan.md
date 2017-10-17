@@ -27,20 +27,24 @@ After all possible hair has been scrapped the toe nails are removed and then the
 Scalding barrel is emptied with a siphon into the alley, contents then washed away with hose water. The scalding barrel is then washed, removed from processing area, and turned upside down to dry.  Any other scalding equipment is also removed and stored. 
 
 The pig is then lowered for improved access to the pelvic region and the [evisceration process]() begins. As soak is removed, it is set aside, immediately processed, or discarded: 
-| Offal | Action | 
-| ----- | ------ | 
-| Gall bladder | Discard | 
-| Bladder | Empty, wash, ice | 
-| Large intestine | hosed out, bagged, ice | 
-| Small intestine | hosed out, bagged, ice | 
-| Caul fat | bagged | 
-| Stomach | hosed out, bagged, ice | 
-| Lungs | bagged | 
-| Heart | bagged | 
-| Liver | bagged | 
+ 
+| Offal | Action | More process | 
+| ----- | ------ | ------------ | 
+| Kidneys | bagged, ice | 
+| Gall bladder | Discard |  | 
+| Bladder | Empty, wash, ice |  |
+| Large intestine | hosed out twice, bagged, ice | Yes | 
+| Small intestine | hosed out twice, bagged, ice | Yes | 
+| Caul fat | bagged, ice | 
+| Stomach | rinsed out twice, bagged, ice | Yes | 
+| Lungs | bagged, ice | 
+| Heart | bagged, ice | 
+| Liver | bagged, ice | 
 | Spleen | ? | 
 
 Cavity is rinsed out with water 
+
+Intestines and stomach are [further processed](). 
 
 Next, the carcass is seasoned, prepared for cooking, and then out on ice. 
 1. On another preparation table, two tarps and then the open [cage]() are positioned. 
