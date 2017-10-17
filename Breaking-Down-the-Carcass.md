@@ -10,7 +10,8 @@ Start by taking the head off.
 6. While securely holding the head by both ears, twist the head in one direction until the vertebre/atlas join separates
 7. Use a knife to cut any remaining tissue and set aside.
 
-## Cut around the bung 
+## Evisceration 
+### Cut around the bung 
 1. Start the cut, a few inches below the rectum, inserting the knife tip into the skin.
   a. If your pig is a female it has an extra hole by the bung, that's a vagina. 
   b. Cut around that too.
@@ -24,17 +25,17 @@ Start by taking the head off.
 9. Pull the rectum out from the hole and tie a string or ziptie around the final portion of the colon.
   - Try not express any feces during this process.
 
-## Cut open the abdominal cavity
+### Cut open the abdominal cavity
 *Note: This can occur concurrently with the bung cutting.* 
 
-### Cut around the pizzle (males) 
+#### Cut around the pizzle (males) 
 *Pizzle: Penis, urethra, urinary tract, and all those goodies which run just under the skin and not through the pelvis. Even though your pig doesn't have dangling balls, your pig might still have a pizzle because of the magic of castration. Female pigs have a thing called vagina, or "hoo hoo." A vagina is different looking - learn the difference.* 
 1. Find the pizzle and score an oval around it, through the skin 
 2. Score a cut from the crotch, just through the skin, down to the oval around the pizzle 
 3. Continue scoring the oval
 4. Once the pizzle and urinary tract are identified, begin extracting it from the oval side, flipping it over the hams when the base is found. 
 
-### Opening the cavity 
+#### Opening the cavity 
 1. Continue the scoring vertical cut from the crotch down to the sternum 
 2. Score through skin, from rear to fore of carcass, all the way down to sternum 
 3. Score through belly fat, from rear to fore of carcass, all the way down to the sternum 
