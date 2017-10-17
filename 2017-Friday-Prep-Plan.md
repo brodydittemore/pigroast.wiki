@@ -14,6 +14,7 @@ But now, there's been a slew of [[advance-preparations]] made. All that's left i
 - 6 small Ziploc bags are near scalding area 
 - 6 large Ziploc bags are near scalding area 
 - Beer is ok on ice 
+- Cooler 1/3 fill of ice, in a contractor bag, is near scalding area 
 
 If we are lucky, there are donuts, [[musubi]], and maybe a nip of bourbon to be had before driving to [Wagon Wheel Ranch]() in [Mt. Airy, MD](). It's a 45-60 minute drive.
 
@@ -62,6 +63,8 @@ The pig is then lowered for improved access to the pelvic region and the [evisce
 | Spleen | ? | 
 
 Cavity is rinsed out with water 
+
+Someone is sent for 6 bags of ice. 
 
 Intestines and stomach are [further processed](). 
 
