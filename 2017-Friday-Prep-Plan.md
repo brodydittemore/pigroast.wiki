@@ -141,10 +141,11 @@ Continue maintaining the fire, adding more wood and shifting rocks as necessary.
 
 ## [Final Pig Prep](https://github.com/brodydittemore/pigroast/wiki/Imu-Process#final-pig-prep) 
 - Insert special rocks into the deep portions of the hams and shoulders 
+- Insert temperature probes into the hams, shoulders, and ribs 
 - Withdraw the cavity rock from the fire, wrap with wet burlap, and insert into the carcass cavity 
 - Cover pig with banana leaves then wet burlap 
 
-## Begin Layering the *Imu* 
+## [Begin Layering the *Imu*](https://github.com/brodydittemore/pigroast/wiki/Imu-Process#begin-the-layering) 
 **The following must be done quickly** 
 - Distribute and level out the coals and hot rocks 
 - Put a layer of smashed banana stalks (or substitute) into the *imu* 
