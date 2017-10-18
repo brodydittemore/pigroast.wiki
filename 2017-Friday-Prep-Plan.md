@@ -29,7 +29,7 @@ The following items should be brought to the farm:
 - [blood collection bowl](https://github.com/brodydittemore/pigroast/wiki/Selecting-the-Hog#Blood-Collection-Container) 
 - whisk 
 - salt 
-- jars 
+- jars (2.5 gallons) 
 - cooler with ice 
 
 If we are lucky, there are donuts, [musubi](), and maybe a nip of bourbon to be had before driving to [Wagon Wheel Ranch](https://www.wagonwheelranch.org/) in [Mt. Airy, MD](https://www.google.com/maps/place/Wagon+Wheel+Ranch/@39.3590151,-77.1138157,15z/data=!4m5!3m4!1s0x0:0x49c38826a4894f0b!8m2!3d39.3590151!4d-77.1138157). It's a 45-60 minute drive.
