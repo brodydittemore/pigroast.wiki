@@ -2,22 +2,24 @@
 By now, there's been a slew of [[advance-preparations]] made. All that's left is the pig and cooking it. We start the day at 9am when 2-6 folks meet at the house. The [scalding barrel](https://github.com/brodydittemore/pigroast/wiki/Scalding-Barrel) is filled 2/3rd with water and a half cup of lime, and will be tended by one person who stays behind and heat the water to 147F. A check is made to ensure that: 
 
 ## Stay Behind Items 
-- Scalding towel land pour out are near the scalding area 
-- Dehairing tools are near the scalding area 
 - Injection tools are in the kitchen 
-- Pliers for the cleaning are in the scalding area 
-- [Gantry](https://github.com/brodydittemore/pigroast/wiki/Building-the-Gantry) and [gambrel]() are secured 
-- Propane tank is full 
-- Propane burner operates 
-- Banana leaves are thawed and near preparation table 
-- Burlap is soaking 
-- Two tarps are near preparation table 
-- [Cage]() is clean and near preparation table 
+- Scalding towel near the scalding area 
+- pour pot near scalding area 
+- Dehairing tools are near the scalding area 
 - 3 trash bags are near scalding area 
 - 6 small Ziploc bags are near scalding area 
 - 6 large Ziploc bags are near scalding area 
-- Cooler 1/3 fill of ice, in a contractor bag, is near scalding area 
-- Beer is ok on ice 
+- Cooler 1/3 fill of ice (in a contractor bag) is near scalding area 
+- Pliers for the cleaning are in the scalding area 
+- Two tarps are near preparation table 
+- Banana leaves are thawed and near preparation table 
+- [Cage]() is clean and near preparation table 
+- [Gantry](https://github.com/brodydittemore/pigroast/wiki/Building-the-Gantry) and [gambrel]() are secured 
+- Propane tank is full 
+- Propane burner operates 
+- Burlap is soaking 
+- Canvas is soaking
+- Beer is on ice 
 
 ## To Go Items 
 The following items should be brought to the farm: 
