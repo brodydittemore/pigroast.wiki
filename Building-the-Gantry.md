@@ -6,7 +6,7 @@ Since the gantry consists of 4 parts, it can be broken down and stored.
 ## Parts
 
 ### Rail 
-A 2x12, bolted into telephone phone on one side, Support's Vertical Arm on the other. The Car rides on top of the rail. 
+A 2x12, bolted into telephone phone on one side, Support's Vertical Arm on the other. The Trolley rides on top of the rail. 
  
 ### Support
 This is a essentially a pole that that supports the other end of the Rail. It is designed with 3 feet of vertical movement, allowing the Rail to be leveled, and if needed, used on uneven surfaces. The Support has holes drilled every 2 inches for vertical positioning of the Lifter Arm. 
@@ -29,8 +29,8 @@ This is a essentially a pole that that supports the other end of the Rail. It is
   - ##### Lifter Arm
     2x4 with additional 2x4 blocks at the top to hold the Rail in place; Lifter Arm slides vertical in and out of the Base's Vertical pocket.    
 
-### Car 
-An upper and lower wheel bolted to angle iron, with a bolt to attach the gambrel and pull rope to (which is used to move the Car/gambrel/pig laterally on the Rail. This movement is useful for taking the hog between the dunk barrel and a more useful dehairing position. 
+### Trolley 
+An upper and lower wheel bolted to angle iron, with a bolt to attach the gambrel and pull rope to (which is used to move the Trolley/gambrel/pig laterally on the Rail. This movement is useful for taking the hog between the dunk barrel and a more useful dehairing position. 
 
 The gantry can be broken down and stored and is designed for reuse.
 
