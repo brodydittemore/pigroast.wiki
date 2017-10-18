@@ -16,14 +16,19 @@ These will get you a processed carcass. How you cook the pig will likely determi
 Each year we tinker. Our current set of tools includes; 
 - kill knife 
 - 2 Bell scrapers 
-- assortment of putty knife 
+- assortment of putty knives 
 - 4 remote meat thermometers 
 - propane burner 
 - weed torch 
-- Gambrel 
+- gambrel 
 - block and tackle 
 - 55 gallon drum 
 - zip tie 
 - gantry 
+- rail car 
 - linesman pliers 
+- blood collection bowl
+- whisk 
+- jars 
+- .22 rifle
 - 
