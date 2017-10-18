@@ -86,3 +86,4 @@ To collect blood, from a neck spear stick or gash, use clean container such as a
 | 2-3             | 96         | 
 
 ### Blood Collection Container 
+A large, flat vessel should be used for collecting the blood. A mixing bowl should work well, assuming it can hold more than 2 gallons. 
