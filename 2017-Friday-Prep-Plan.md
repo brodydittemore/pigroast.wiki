@@ -68,7 +68,7 @@ Difficult hair areas can be dealt with by:
 After all possible hair has been scrapped, remaining hair is removed by [burning it off](https://github.com/brodydittemore/pigroast/wiki/Processing-the-Carcass#burn-it-off) with a weed torch.
 
 ## Final Clean-up 
-Then, the [trotters are cleaned](https://github.com/brodydittemore/pigroast/wiki/Processing-the-Carcass#clean-the-trotters) - toe nails and toes pads are removed. 
+Then, the [trotters are cleaned](https://github.com/brodydittemore/pigroast/wiki/Processing-the-Carcass#clean-the-trotters) - toe nails and toes pads are removed using linesman pliers and/or a meat hook. 
 
 Next, the pig is thoroughly rinsed and cleaned with scrub brushes.
 
