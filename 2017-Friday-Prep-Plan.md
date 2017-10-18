@@ -1,5 +1,5 @@
 # Departure Prep 
-By now, there's been a slew of [[advance-preparations]] made. All that's left is the pig and cooking it. We start the day at 9am when 2-6 folks meet at the house. The [scalding barrel](https://github.com/brodydittemore/pigroast/wiki/Scalding-Barrel) is filled 2/3rd with water and a half cup of lime, and will be tended by one person who stays behind and heat the water to 147F. A check is made to ensure that: 
+By now, there's been a slew of advance preparations made. All that's left is the pig and cooking it. We start the day at 9am when 2-6 folks meet at the house. The [scalding barrel](https://github.com/brodydittemore/pigroast/wiki/Scalding-Barrel) is filled 2/3rd with water and a half cup of lime, and will be tended by one person who stays behind and heat the water to 147F. A check is made to ensure that: 
 
 ## Stay Behind Items 
 - Injection tools are in the kitchen 
