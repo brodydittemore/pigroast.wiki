@@ -85,6 +85,23 @@ Start by taking the head off.
 2. Rub with salt and scrap to remove the membrane 
 3. Rinse and drain repeatedly until it smells clean
 
+## Gland Removal 
+Pigs have glands and the trend to have a stink about them. These glands should be removed, inspected, and discarded. 
+
+### Lymphatic Nodes 
+This is composed of glands, or "kernels," throughout the body. Glands that are blackish it bloodshot indicated an illness, while gray or leaden is a normal color. 
+
+Here are the ones to bother with:, according to a [bulletin]( https://books.google.com/books?id=zgjOAAAAMAAJ&pg=PA76&lpg=PA76&dq=hog+kernel+gland&source=bl&ots=FWUim9G-9T&sig=dBpmQ8kS_5CoUvmkvpephNQ6ny4&hl=en&sa=X&ved=0ahUKEwienseQ3fzWAhWB4CYKHXbGDbcQ6AEIMzAB#v=onepage&q=hog%20kernel%20gland&f=true): 
+1. Throat, near angle of the jaw. 
+2. Inguinal, or flank glands. 
+3. Bronchial, in thoracic cavity. 
+4. Mediastinal, in thoracic cavity. 
+5. Portals, between stomach and liver. 
+6. Mesenteric, within the guy or leaf fat. 
+
+
+### Scent Glands
+
 ## Process the Head 
 1. Using a sharp knife, shave off as much hair as possible 
 2. Use a torch to clean up remaining hair and around eyes 
