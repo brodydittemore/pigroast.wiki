@@ -10,3 +10,6 @@
 
 # Cuts 
 - [Breaking a hog down](https://vimeo.com/32367993) 
+
+# Offal 
+- [Common terms](http://www.sandandsuccotash.com/variety-meat-terminology-and-preparation-techniques/) 
