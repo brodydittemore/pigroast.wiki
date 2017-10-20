@@ -78,7 +78,7 @@ Furthermore,
 > The slightly increased bleeding times of spear-stuck animals is of little practical significance because the actual increase is quite small. 
 
 ### Blood Collection 
-To collect blood, from a neck spear stick or gash, use clean container such as a mixing bowl. A pig will have an [estimated 77mL per kg of blood](https://web.archive.org/web/20110606212907/http://www.drexelmed.edu/documents/ULAR/IACUC_drugs.pdf) - that's 2.25 gallons for a market weight pig. Immediately after collection, the blood should be strained and stirred frequently. Then add 5% of salt per weight (e.g., 5g salt for 100g of blood), stir well, and refrigerate. Blood can be held out if the body for the following temp/times before bacteriological growth reaches unacceptable levels:
+To collect blood, from a neck spear stick or gash, use clean container such as a mixing bowl. A pig will have an [estimated 77mL per kg of blood](https://web.archive.org/web/20110606212907/http://www.drexelmed.edu/documents/ULAR/IACUC_drugs.pdf) - that's 2.25 gallons for a market weight pig. Immediately after collection, the blood should be strained and stirred frequently. Then add 1 tablespoon of salt or vinegar per quarter (one source says, "Then add 5% of salt per weight (e.g., 5g salt for 100g of blood)"), stir well, and refrigerate. Blood can be held out if the body for the following temp/times before bacteriological growth reaches unacceptable levels:
 
 | Temperature (C) | Time (Hrs) | 
 | --------------- | ---------- |
