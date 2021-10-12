@@ -19,7 +19,8 @@ Getting into cooking a whole hog isn't easy, and while its possible to wing it, 
 - Pig doesn't die 
 - Farmers show up late 
 - Power outages 
-Be prepared for things to fail. Have a backup plan and don't serve your guests something bad. They'll eat hot dogs (proven). 
+
+Be prepared for things to fail. Have a backup plan and don't serve your guests something bad. They'll eat hot dogs (proven) and still have a good time. 
 
 # From a Pig to a Meat
 **If this is still your thing, here's where you start:** 
