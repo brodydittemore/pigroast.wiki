@@ -1,5 +1,5 @@
 ## *Imu* 
-An *imu* is a Hawaiian underground pit oven which uses steam to cook food. Other Polynesian cultures have a similar practice, including Fijian *lovo* and the Māori *hāngi*. Also similar to a New England clam bake and Chilean *curanto*. In short, you dig a hole, make a big fire with rocks in it for thermal mass, cover the fire with vegetation, then textiles (canvas & burlap), then food, then more vegetation and burlap, and finally bury with soil or sand. Pig cooked in an *imu* is called *kalua*. Imus are typically lit at night, so that as the fire burns and heats the rocks, the rocks begin to glow when they are super heated and ready.
+An *imu* is a Hawaiian underground pit oven which uses steam to cook food. Other Polynesian cultures have a similar practice, including Fijian *lovo* and the Māori *hāngi*. Also similar to a New England clam bake, Chilean *curanto*, Peruvian *huaitia*, and Korean *삼굿구이 (sahm goot goo eeh)*. In short, you dig a hole, make a big fire with rocks in it for thermal mass, cover the fire with vegetation, then textiles (canvas & burlap), then food, then more vegetation and burlap, and finally bury with soil or sand. Pig cooked in an *imu* is called *kalua*. Imus are typically lit at night, so that as the fire burns and heats the rocks, the rocks begin to glow when they are super heated and ready.
 
 ### Hole Size
 Typical depth of an *imu* is something you can climb back out of. 3 or 4 feet deep. Shallower and it requires more vegetation to cover and a source of dirt that isn't the hole you just dug. *Imus* can also be very large, with room for 20 pigs, plus additional food items, to serve 60 families at once.
@@ -38,7 +38,7 @@ Special rocks slab-sized rocks are reserved to insert into the abdominal cavity,
 ### Vegetation 
 Traditionally, smashed banana stalk, banana leaves, and [ti](https://en.wikipedia.org/wiki/Cordyline_fruticosa) leaves are used. The flavor of ti more evident right after the *kalua* pig is removed from the *imu*, backed by the banana leave. This flavor disappears quickly and is not evident when reheated. 
 - Substitutes: 
-  - Cabbage: In small amounts this may work, but using 125 pounds of cabbage heads will infuse your pork with a dirty gy sock flavor. 
+  - Cabbage: In small amounts this may work, but using 125 pounds of cabbage heads will infuse your pork with a dirty gym sock flavor. 
   - Water soaked corn husks (Iowa has a earthen oven tradition that utilizes corn husks) 
 
 ### Textiles 
